@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-11-29T02:47:11+01:00",
+  "checked_at": "2026-11-29T10:29:41+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-11-29T02:47:11+01:00",
+    "checked_at": "2026-11-29T10:29:41+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.857,
-    "diesel": 2.099,
-    "e5_updated_at": "2026-11-29T02:15+01:00",
-    "diesel_updated_at": "2026-11-29T02:15+01:00",
+    "e5": 1.808,
+    "diesel": 2.05,
+    "e5_updated_at": "2026-11-29T09:55+01:00",
+    "diesel_updated_at": "2026-11-29T09:55+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-11-29T02:47:11+01:00",
+    "checked_at": "2026-11-29T10:29:41+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -68,19 +68,19 @@
     "boundary_url": "https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/4_niedrig.geo.json",
     "boundary_state": "Nordrhein-Westfalen",
     "boundary_state_id": "DE-NW",
-    "checked_at": "2026-11-29T02:47:11+01:00",
+    "checked_at": "2026-11-29T10:29:41+01:00",
     "note": "Unweighted average of currently active Supercharger site prices in NRW",
     "boundary_attribution": "GeoJSON: isellsoap/deutschlandGeoJSON"
   },
   "nrw_supercharger_prices": {
-    "average": 0.3094,
-    "min": 0.26,
-    "max": 0.41,
+    "average": 0.4175,
+    "min": 0.35,
+    "max": 0.45,
     "priced_sites": 16,
     "total_sites": 19,
     "currency": "EUR",
     "unit": "kwh",
-    "calculated_at": "2026-11-29T02:47:11+01:00"
+    "calculated_at": "2026-11-29T10:29:41+01:00"
   },
   "superchargers": [
     {
@@ -24488,6 +24488,12 @@
   ],
   "regional_news": [
     {
+      "title": "Tesla-Woche 48/26: FSD 15 startet, Emag-Kauf, KI-Hardware, SpaceX-Spende, VW mit V2G",
+      "url": "https://teslamag.de/news/tesla-48-26-fsd-15-startet-emag-kauf-ki-hardware-spacex-spende-vw-startet-v2g-67866",
+      "published_at": "2026-11-29T07:19:35+01:00",
+      "source": "TeslaMag.de"
+    },
+    {
       "title": "Aktuell: Tesla will laut Kartell-Anmeldung Teile von deutschem Maschinenbauer Emag kaufen",
       "url": "https://teslamag.de/news/tesla-uebernimmt-laut-bericht-220-beschaeftigte-von-kriselndem-maschinenbauer-emag-67841",
       "published_at": "2026-11-27T11:11:14+01:00",
@@ -24552,21 +24558,15 @@
       "url": "https://teslamag.de/news/tesla-in-gruenheide-nicht-noch-eine-model-y-fabrik-batterien-mitte-2027-67753",
       "published_at": "2026-11-12T07:11:41+01:00",
       "source": "TeslaMag.de"
-    },
-    {
-      "title": "Aktuell: Cybertruck-Nachfrage laut Tesla-Chef hoch – „viele“ Kunden bekommen keinen mehr",
-      "url": "https://teslamag.de/news/musk-nachfrage-tesla-cybertruck-hoch-viele-kunden-geld-zurueck-67742",
-      "published_at": "2026-11-10T06:57:04+01:00",
-      "source": "TeslaMag.de"
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x81 in position 1: invalid start byte"
+    "suc_tracker": "'utf-8' codec can't decode byte 0xba in position 1: invalid start byte"
   },
-  "superchargers_updated_at": "2026-11-29T02:47:11+01:00",
-  "nrw_supercharger_prices_updated_at": "2026-11-29T02:47:11+01:00",
-  "news_updated_at": "2026-11-29T02:47:11+01:00",
-  "regional_news_updated_at": "2026-11-29T02:47:11+01:00",
-  "fuel_prices_updated_at": "2026-11-29T02:47:11+01:00",
-  "tesla_stock_updated_at": "2026-11-29T02:47:11+01:00"
+  "superchargers_updated_at": "2026-11-29T10:29:41+01:00",
+  "nrw_supercharger_prices_updated_at": "2026-11-29T10:29:41+01:00",
+  "news_updated_at": "2026-11-29T10:29:41+01:00",
+  "regional_news_updated_at": "2026-11-29T10:29:41+01:00",
+  "fuel_prices_updated_at": "2026-11-29T10:29:41+01:00",
+  "tesla_stock_updated_at": "2026-11-29T10:29:41+01:00"
 }
