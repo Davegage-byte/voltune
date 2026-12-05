@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-05T13:41:44+01:00",
+  "checked_at": "2026-12-05T21:55:13+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-05T13:41:44+01:00",
+    "checked_at": "2026-12-05T21:55:13+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 2.016,
-    "diesel": 2.216,
-    "e5_updated_at": "2026-12-05T13:15+01:00",
-    "diesel_updated_at": "2026-12-05T13:15+01:00",
+    "e5": 1.871,
+    "diesel": 2.113,
+    "e5_updated_at": "2026-12-05T21:25+01:00",
+    "diesel_updated_at": "2026-12-05T21:25+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-05T13:41:44+01:00",
+    "checked_at": "2026-12-05T21:55:13+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -68,19 +68,19 @@
     "boundary_url": "https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/4_niedrig.geo.json",
     "boundary_state": "Nordrhein-Westfalen",
     "boundary_state_id": "DE-NW",
-    "checked_at": "2026-12-05T13:41:44+01:00",
+    "checked_at": "2026-12-05T21:55:13+01:00",
     "note": "Unweighted average of currently active Supercharger site prices in NRW",
     "boundary_attribution": "GeoJSON: isellsoap/deutschlandGeoJSON"
   },
   "nrw_supercharger_prices": {
-    "average": 0.4175,
+    "average": 0.415,
     "min": 0.35,
     "max": 0.45,
     "priced_sites": 16,
     "total_sites": 19,
     "currency": "EUR",
     "unit": "kwh",
-    "calculated_at": "2026-12-05T13:41:44+01:00"
+    "calculated_at": "2026-12-05T21:55:13+01:00"
   },
   "superchargers": [
     {
@@ -24446,6 +24446,26 @@
   ],
   "news": [
     {
+      "title": "Musk Reveals HW3 Bug That Crippled Performance: What’s Next for HW3 FSD Owners?",
+      "url": "https://www.notateslaapp.com/news/5139/musk-reveals-hw3-bug-that-crippled-performance-whats-next-for-hw3-fsd-owners",
+      "published_at": "2026-12-05T17:23:00+01:00"
+    },
+    {
+      "title": "Tesla Raises Model Y L Price & Cybertruck Order Fee",
+      "url": "https://www.notateslaapp.com/news/5137/tesla-raises-model-y-l-price-cybertruck-order-fee",
+      "published_at": "2026-12-05T16:23:00+01:00"
+    },
+    {
+      "title": "Tesla’s Mobile Robovan Diner Is Coming to Superchargers",
+      "url": "https://www.notateslaapp.com/news/5135/teslas-mobile-robovan-diner-is-coming-to-superchargers",
+      "published_at": "2026-12-05T16:00:00+01:00"
+    },
+    {
+      "title": "NHTSA Rejects Petition to Recall 2.2 Million Tesla Vehicles",
+      "url": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
+      "published_at": "2026-12-05T15:21:00+01:00"
+    },
+    {
       "title": "Tesla Launches $195 Cybertruck Console Bridge",
       "url": "https://www.notateslaapp.com/news/5134/tesla-launches-195-cybertruck-console-bridge",
       "published_at": "2026-12-05T00:35:00+01:00"
@@ -24464,26 +24484,6 @@
       "title": "2026 Tesla Shareholder Meeting Recap: Optimus, FSD, Cybercab & More",
       "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
       "published_at": "2026-12-04T21:00:00+01:00"
-    },
-    {
-      "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Consumer Vehicles Less Than 5%, Says Musk",
-      "url": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
-      "published_at": "2026-12-04T02:59:00+01:00"
-    },
-    {
-      "title": "Musk Says FSD Transfers Are Coming Back for HW3 Owners",
-      "url": "https://www.notateslaapp.com/news/5128/musk-says-fsd-transfers-are-coming-back-for-hw3-owners",
-      "published_at": "2026-12-04T01:44:00+01:00"
-    },
-    {
-      "title": "Musk Says No Plans for Tesla App Store, but Screen Mirroring Is Coming",
-      "url": "https://www.notateslaapp.com/news/5127/elon-musk-talks-about-making-a-tesla-app-store",
-      "published_at": "2026-12-03T23:54:00+01:00"
-    },
-    {
-      "title": "Musk: Tesla Has 1.7M FSD Customers, EU Approval Likely This Month",
-      "url": "https://www.notateslaapp.com/news/5126/musk-tesla-has-17m-fsd-customers-eu-approval-this-month",
-      "published_at": "2026-12-03T23:14:00+01:00"
     }
   ],
   "regional_news": [
@@ -24561,12 +24561,12 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xe2 in position 1: invalid continuation byte"
+    "suc_tracker": "'utf-8' codec can't decode byte 0x91 in position 1: invalid start byte"
   },
-  "superchargers_updated_at": "2026-12-05T13:41:44+01:00",
-  "nrw_supercharger_prices_updated_at": "2026-12-05T13:41:44+01:00",
-  "news_updated_at": "2026-12-05T13:41:44+01:00",
-  "regional_news_updated_at": "2026-12-05T13:41:44+01:00",
-  "fuel_prices_updated_at": "2026-12-05T13:41:44+01:00",
-  "tesla_stock_updated_at": "2026-12-05T13:41:44+01:00"
+  "superchargers_updated_at": "2026-12-05T21:55:13+01:00",
+  "nrw_supercharger_prices_updated_at": "2026-12-05T21:55:13+01:00",
+  "news_updated_at": "2026-12-05T21:55:13+01:00",
+  "regional_news_updated_at": "2026-12-05T21:55:13+01:00",
+  "fuel_prices_updated_at": "2026-12-05T21:55:13+01:00",
+  "tesla_stock_updated_at": "2026-12-05T21:55:13+01:00"
 }
