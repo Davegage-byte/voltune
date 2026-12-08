@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-07T23:16:33+01:00",
+  "checked_at": "2026-12-08T08:44:51+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-07T23:16:33+01:00",
+    "checked_at": "2026-12-08T08:44:51+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.825,
-    "diesel": 2.06,
-    "e5_updated_at": "2026-12-07T22:50+01:00",
-    "diesel_updated_at": "2026-12-07T22:50+01:00",
+    "e5": 1.809,
+    "diesel": 2.045,
+    "e5_updated_at": "2026-12-08T08:10+01:00",
+    "diesel_updated_at": "2026-12-08T08:10+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-07T23:16:33+01:00",
+    "checked_at": "2026-12-08T08:44:51+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37048,9 +37048,9 @@
   ],
   "regional_news": [
     {
-      "title": "Aktuell: Erwartete Fusion von Tesla und SpaceX vorerst abgesagt – Uneinigkeit über Bewertung",
+      "title": "Aktuell: Erwartete Fusion von Tesla und SpaceX vorerst abgesagt – Aktie fällt um mehr als 10%",
       "url": "https://teslamag.de/news/erwartete-fusion-tesla-spacex-abgesagt-uneinigkeit-bewertung-67924",
-      "published_at": "2026-12-07T15:05:27+01:00",
+      "published_at": "2026-12-08T08:05:27+01:00",
       "source": "TeslaMag.de"
     },
     {
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xc6 in position 3: invalid continuation byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x81 in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-07T23:16:33+01:00",
+  "superchargers_updated_at": "2026-12-08T08:44:51+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-07T23:16:33+01:00",
-  "regional_news_updated_at": "2026-12-07T23:16:33+01:00",
-  "fuel_prices_updated_at": "2026-12-07T23:16:33+01:00",
-  "tesla_stock_updated_at": "2026-12-07T23:16:33+01:00"
+  "news_updated_at": "2026-12-08T08:44:51+01:00",
+  "regional_news_updated_at": "2026-12-08T08:44:51+01:00",
+  "fuel_prices_updated_at": "2026-12-08T08:44:51+01:00",
+  "tesla_stock_updated_at": "2026-12-08T08:44:51+01:00"
 }
