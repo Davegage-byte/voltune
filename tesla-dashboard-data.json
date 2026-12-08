@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-08T08:44:51+01:00",
+  "checked_at": "2026-12-08T20:48:02+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-08T08:44:51+01:00",
+    "checked_at": "2026-12-08T20:48:02+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.809,
-    "diesel": 2.045,
-    "e5_updated_at": "2026-12-08T08:10+01:00",
-    "diesel_updated_at": "2026-12-08T08:10+01:00",
+    "e5": 1.81,
+    "diesel": 2.039,
+    "e5_updated_at": "2026-12-08T20:20+01:00",
+    "diesel_updated_at": "2026-12-08T20:20+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-08T08:44:51+01:00",
+    "checked_at": "2026-12-08T20:48:02+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 368.12,
+    "price": 361.39,
     "currency": "USD",
-    "market_time": "2026-12-07T22:00:00+01:00",
+    "market_time": "2026-12-08T20:48:06+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,21 @@
   ],
   "news": [
     {
+      "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
+      "url": "https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store",
+      "published_at": "2026-12-08T20:12:00+01:00"
+    },
+    {
+      "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
+      "url": "https://www.notateslaapp.com/news/5151/screen-mirroring-is-coming-to-teslas-a-look-at-the-possibilities",
+      "published_at": "2026-12-08T18:40:00+01:00"
+    },
+    {
+      "title": "Tesla Teases 2026 Holiday Update and New Santa Mode",
+      "url": "https://www.notateslaapp.com/news/5150/tesla-teases-its-2026-holiday-update-and-we-could-see-the-feature-list-this-week",
+      "published_at": "2026-12-08T18:39:00+01:00"
+    },
+    {
       "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
       "url": "https://www.notateslaapp.com/news/5149/tesla-to-launch-robotaxi-in-las-vegas-and-arizona-soon",
       "published_at": "2026-12-07T20:56:00+01:00"
@@ -37029,24 +37044,15 @@
       "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation",
       "url": "https://www.notateslaapp.com/news/5141/tesla-spacex-scrap-merger-talks-after-failing-to-reach-agreement-on-valuation",
       "published_at": "2026-12-07T15:48:00+01:00"
-    },
-    {
-      "title": "FSD 15.0.3 Release Notes (Update 2026.38.6.131)",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
-      "published_at": "2026-12-07T12:50:51+01:00"
-    },
-    {
-      "title": "FSD 14.3.13 Europe Release Notes (Update 2026.45.3.1)",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
-      "published_at": "2026-12-06T19:40:00+01:00"
-    },
-    {
-      "title": "Musk Reveals HW3 Bug That Crippled Performance: What’s Next for HW3 FSD Owners?",
-      "url": "https://www.notateslaapp.com/news/5139/musk-reveals-hw3-bug-that-crippled-performance-whats-next-for-hw3-fsd-owners",
-      "published_at": "2026-12-05T17:23:00+01:00"
     }
   ],
   "regional_news": [
+    {
+      "title": "Aktuell: Tesla-Fusion mit SpaceX gescheitert – jetzt Rückbesinnung auf Elektroauto-Geschäft?",
+      "url": "https://teslamag.de/news/tesla-fusion-spacex-gescheitert-rueckbesinnung-elektroauto-geschaeft-67947",
+      "published_at": "2026-12-08T12:49:03+01:00",
+      "source": "TeslaMag.de"
+    },
     {
       "title": "Aktuell: Erwartete Fusion von Tesla und SpaceX vorerst abgesagt – Aktie fällt um mehr als 10%",
       "url": "https://teslamag.de/news/erwartete-fusion-tesla-spacex-abgesagt-uneinigkeit-bewertung-67924",
@@ -37112,22 +37118,16 @@
       "url": "https://teslamag.de/news/47-26-tesla-model-y-l-robotaxi-tad-italien-silizium-fabrik-musk-politik-67815",
       "published_at": "2026-11-22T07:08:40+01:00",
       "source": "TeslaMag.de"
-    },
-    {
-      "title": "Aktuell: Tesla Model Y bei 1. TÜV-Prüfung mit höchster Mängel-Quote, Model 3 wird besser",
-      "url": "https://teslamag.de/news/tesla-model-y-tuev-hoechste-maengel-quote-model-3-besser-67807",
-      "published_at": "2026-11-20T07:31:46+01:00",
-      "source": "TeslaMag.de"
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x81 in position 1: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x83 in position 2: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-08T08:44:51+01:00",
+  "superchargers_updated_at": "2026-12-08T20:48:02+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-08T08:44:51+01:00",
-  "regional_news_updated_at": "2026-12-08T08:44:51+01:00",
-  "fuel_prices_updated_at": "2026-12-08T08:44:51+01:00",
-  "tesla_stock_updated_at": "2026-12-08T08:44:51+01:00"
+  "news_updated_at": "2026-12-08T20:48:02+01:00",
+  "regional_news_updated_at": "2026-12-08T20:48:02+01:00",
+  "fuel_prices_updated_at": "2026-12-08T20:48:02+01:00",
+  "tesla_stock_updated_at": "2026-12-08T20:48:02+01:00"
 }
