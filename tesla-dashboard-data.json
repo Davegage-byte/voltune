@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-08T20:48:02+01:00",
+  "checked_at": "2026-12-09T05:20:09+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-08T20:48:02+01:00",
+    "checked_at": "2026-12-09T05:20:09+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.81,
-    "diesel": 2.039,
-    "e5_updated_at": "2026-12-08T20:20+01:00",
-    "diesel_updated_at": "2026-12-08T20:20+01:00",
+    "e5": 1.832,
+    "diesel": 2.062,
+    "e5_updated_at": "2026-12-09T04:55+01:00",
+    "diesel_updated_at": "2026-12-09T04:55+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-08T20:48:02+01:00",
+    "checked_at": "2026-12-09T05:20:09+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 361.39,
+    "price": 364.7,
     "currency": "USD",
-    "market_time": "2026-12-08T20:48:06+01:00",
+    "market_time": "2026-12-08T22:00:00+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,21 @@
   ],
   "news": [
     {
+      "title": "Tesla Announces 2026 Holiday Update: FSD V15, Grok on Intel, Car Decals & More",
+      "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
+      "published_at": "2026-12-08T22:30:00+01:00"
+    },
+    {
+      "title": "Tesla Diner Is Getting a 15-Foot Neon Sign",
+      "url": "https://www.notateslaapp.com/news/5155/tesla-diner-is-getting-a-15-foot-neon-sign",
+      "published_at": "2026-12-08T21:29:00+01:00"
+    },
+    {
+      "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
+      "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
+      "published_at": "2026-12-08T21:01:00+01:00"
+    },
+    {
       "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
       "url": "https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store",
       "published_at": "2026-12-08T20:12:00+01:00"
@@ -37029,21 +37044,6 @@
       "title": "Tesla Doubles Miami Robotaxi Area, Now Covers Miami Beach",
       "url": "https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach",
       "published_at": "2026-12-07T20:25:00+01:00"
-    },
-    {
-      "title": "Tesla Starts Rolling Out FSD v14.3.13 in Europe",
-      "url": "https://www.notateslaapp.com/news/5147/tesla-starts-rolling-out-fsd-v14313-in-europe",
-      "published_at": "2026-12-07T18:46:00+01:00"
-    },
-    {
-      "title": "Tesla May Build Autonomous Airstream: Franz Says 'Let's Talk'",
-      "url": "https://www.notateslaapp.com/news/5146/tesla-may-build-autonomous-airstream-franz-says-lets-talk",
-      "published_at": "2026-12-07T17:15:00+01:00"
-    },
-    {
-      "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation",
-      "url": "https://www.notateslaapp.com/news/5141/tesla-spacex-scrap-merger-talks-after-failing-to-reach-agreement-on-valuation",
-      "published_at": "2026-12-07T15:48:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x83 in position 2: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xb2 in position 7: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-08T20:48:02+01:00",
+  "superchargers_updated_at": "2026-12-09T05:20:09+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-08T20:48:02+01:00",
-  "regional_news_updated_at": "2026-12-08T20:48:02+01:00",
-  "fuel_prices_updated_at": "2026-12-08T20:48:02+01:00",
-  "tesla_stock_updated_at": "2026-12-08T20:48:02+01:00"
+  "news_updated_at": "2026-12-09T05:20:09+01:00",
+  "regional_news_updated_at": "2026-12-09T05:20:09+01:00",
+  "fuel_prices_updated_at": "2026-12-09T05:20:09+01:00",
+  "tesla_stock_updated_at": "2026-12-09T05:20:09+01:00"
 }
