@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-09T19:03:16+01:00",
+  "checked_at": "2026-12-10T08:31:35+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-09T19:03:16+01:00",
+    "checked_at": "2026-12-10T08:31:35+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.828,
-    "diesel": 2.057,
-    "e5_updated_at": "2026-12-09T18:35+01:00",
-    "diesel_updated_at": "2026-12-09T18:35+01:00",
+    "e5": 1.814,
+    "diesel": 2.044,
+    "e5_updated_at": "2026-12-10T08:05+01:00",
+    "diesel_updated_at": "2026-12-10T08:05+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-09T19:03:16+01:00",
+    "checked_at": "2026-12-10T08:31:35+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 355.79,
+    "price": 349.02,
     "currency": "USD",
-    "market_time": "2026-12-09T19:03:20+01:00",
+    "market_time": "2026-12-09T22:00:00+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,21 @@
   ],
   "news": [
     {
+      "title": "Tesla’s 2026 Holiday Update Adds Live Scores & New Layout to SiriusXM",
+      "url": "https://www.notateslaapp.com/news/5167/teslas-2026-holiday-update-adds-live-scores-to-siriusxm",
+      "published_at": "2026-12-09T23:22:00+01:00"
+    },
+    {
+      "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Adds Support Model 3 and Cybertruck [VIDEO]",
+      "url": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
+      "published_at": "2026-12-09T22:33:00+01:00"
+    },
+    {
+      "title": "Rivian Autonomy & AI Day 2026 Recap: Point to Point Self-Driving, D2 Robotaxis, Claude & More",
+      "url": "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more",
+      "published_at": "2026-12-09T21:34:00+01:00"
+    },
+    {
       "title": "Rivian Introduces Its Tesla Cybercab Competitor: The R2 D2",
       "url": "https://www.notateslaapp.com/news/5163/rivian-introduces-its-tesla-cybercab-competitor-the-r2-d2",
       "published_at": "2026-12-09T18:28:00+01:00"
@@ -37029,24 +37044,15 @@
       "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
       "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
       "published_at": "2026-12-08T21:01:00+01:00"
-    },
-    {
-      "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
-      "url": "https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store",
-      "published_at": "2026-12-08T20:12:00+01:00"
-    },
-    {
-      "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
-      "url": "https://www.notateslaapp.com/news/5151/screen-mirroring-is-coming-to-teslas-a-look-at-the-possibilities",
-      "published_at": "2026-12-08T18:40:00+01:00"
-    },
-    {
-      "title": "Tesla Teases 2026 Holiday Update and New Santa Mode",
-      "url": "https://www.notateslaapp.com/news/5150/tesla-teases-its-2026-holiday-update-and-we-could-see-the-feature-list-this-week",
-      "published_at": "2026-12-08T18:39:00+01:00"
     }
   ],
   "regional_news": [
+    {
+      "title": "Aktuell: Tesla bringt zu Weihnachten Update mit FSD V15, Grok-KI für Intel und Roadster-Spiel",
+      "url": "https://teslamag.de/news/tesla-weihnachten-update-fsd-v15-grok-ki-intel-roadster-spiel-67960",
+      "published_at": "2026-12-10T06:55:23+01:00",
+      "source": "TeslaMag.de"
+    },
     {
       "title": "Aktuell: Tesla-Fusion mit SpaceX gescheitert – schlecht für Musk, gut für Elektroauto-Fokus?",
       "url": "https://teslamag.de/news/tesla-fusion-spacex-gescheitert-rueckbesinnung-elektroauto-geschaeft-67947",
@@ -37112,22 +37118,16 @@
       "url": "https://teslamag.de/news/tesla-robotaxi-version-fsd-kunden-kein-wort-autonomes-fahren-67822",
       "published_at": "2026-11-23T11:34:15+01:00",
       "source": "TeslaMag.de"
-    },
-    {
-      "title": "Tesla-Woche 47/26: Model Y L wird Robotaxi, TAD für Italien, Silizium-Fabrik, Musk-Politik",
-      "url": "https://teslamag.de/news/47-26-tesla-model-y-l-robotaxi-tad-italien-silizium-fabrik-musk-politik-67815",
-      "published_at": "2026-11-22T07:08:40+01:00",
-      "source": "TeslaMag.de"
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xa4 in position 1: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x97 in position 2: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-09T19:03:16+01:00",
+  "superchargers_updated_at": "2026-12-10T08:31:35+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-09T19:03:16+01:00",
-  "regional_news_updated_at": "2026-12-09T19:03:16+01:00",
-  "fuel_prices_updated_at": "2026-12-09T19:03:16+01:00",
-  "tesla_stock_updated_at": "2026-12-09T19:03:16+01:00"
+  "news_updated_at": "2026-12-10T08:31:35+01:00",
+  "regional_news_updated_at": "2026-12-10T08:31:35+01:00",
+  "fuel_prices_updated_at": "2026-12-10T08:31:35+01:00",
+  "tesla_stock_updated_at": "2026-12-10T08:31:35+01:00"
 }
