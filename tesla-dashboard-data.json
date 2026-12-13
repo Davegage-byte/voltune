@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-13T00:24:44+01:00",
+  "checked_at": "2026-12-13T11:06:22+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-13T00:24:44+01:00",
+    "checked_at": "2026-12-13T11:06:22+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.819,
-    "diesel": 2.041,
-    "e5_updated_at": "2026-12-12T23:55+01:00",
-    "diesel_updated_at": "2026-12-12T23:55+01:00",
+    "e5": 1.784,
+    "diesel": 2.006,
+    "e5_updated_at": "2026-12-13T10:35+01:00",
+    "diesel_updated_at": "2026-12-13T10:35+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-13T00:24:44+01:00",
+    "checked_at": "2026-12-13T11:06:22+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,11 @@
   ],
   "news": [
     {
+      "title": "First Look at the Tesla App’s New Game Controller Feature and How It Works [VIDEO]",
+      "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video",
+      "published_at": "2026-12-13T03:27:00+01:00"
+    },
+    {
       "title": "First Look at Grok Text Messaging in Tesla's 2026 Holiday Update [VIDEO]",
       "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video",
       "published_at": "2026-12-13T00:06:00+01:00"
@@ -37039,14 +37044,15 @@
       "title": "Tesla Launches Cybercab Rides in Miami for Just $5",
       "url": "https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5",
       "published_at": "2026-12-11T22:41:00+01:00"
-    },
-    {
-      "title": "Tesla’s 2026 Passport Is Like Spotify Wrapped for Your Car [VIDEO]",
-      "url": "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
-      "published_at": "2026-12-11T21:45:00+01:00"
     }
   ],
   "regional_news": [
+    {
+      "title": "Tesla-Woche 50/26: Antrag für Grünheide, AfD lockt Musk, Winter-Reichweiten, Rivian R2-D2",
+      "url": "https://teslamag.de/news/tesla-50-26-gruenheide-antrag-afd-lockt-musk-winter-reichweiten-rivian-r2-d2-67975",
+      "published_at": "2026-12-13T07:14:10+01:00",
+      "source": "TeslaMag.de"
+    },
     {
       "title": "Aktuell: Tesla bringt zu Weihnachten Update mit FSD V15, Grok-KI für Intel und Roadster-Spiel",
       "url": "https://teslamag.de/news/tesla-weihnachten-update-fsd-v15-grok-ki-intel-roadster-spiel-67960",
@@ -37112,22 +37118,16 @@
       "url": "https://teslamag.de/news/elektroautos-europa-immer-beliebter-tesla-bis-oktober-ueber-durchschnitt-67837",
       "published_at": "2026-11-25T07:27:01+01:00",
       "source": "TeslaMag.de"
-    },
-    {
-      "title": "Aktuell: Tesla schickt Kunden Robotaxi-Version von FSD – kein Wort über autonomes Fahren",
-      "url": "https://teslamag.de/news/tesla-robotaxi-version-fsd-kunden-kein-wort-autonomes-fahren-67822",
-      "published_at": "2026-11-23T11:34:15+01:00",
-      "source": "TeslaMag.de"
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xed in position 1: invalid continuation byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x99 in position 4: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-13T00:24:44+01:00",
+  "superchargers_updated_at": "2026-12-13T11:06:22+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-13T00:24:44+01:00",
-  "regional_news_updated_at": "2026-12-13T00:24:44+01:00",
-  "fuel_prices_updated_at": "2026-12-13T00:24:44+01:00",
-  "tesla_stock_updated_at": "2026-12-13T00:24:44+01:00"
+  "news_updated_at": "2026-12-13T11:06:22+01:00",
+  "regional_news_updated_at": "2026-12-13T11:06:22+01:00",
+  "fuel_prices_updated_at": "2026-12-13T11:06:22+01:00",
+  "tesla_stock_updated_at": "2026-12-13T11:06:22+01:00"
 }
