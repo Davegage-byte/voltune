@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-14T17:24:31+01:00",
+  "checked_at": "2026-12-15T13:53:03+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-14T17:24:31+01:00",
+    "checked_at": "2026-12-15T13:53:03+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.845,
-    "diesel": 2.068,
-    "e5_updated_at": "2026-12-14T16:50+01:00",
-    "diesel_updated_at": "2026-12-14T16:50+01:00",
+    "e5": 1.955,
+    "diesel": 2.142,
+    "e5_updated_at": "2026-12-15T13:25+01:00",
+    "diesel_updated_at": "2026-12-15T13:25+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-14T17:24:31+01:00",
+    "checked_at": "2026-12-15T13:53:03+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 364.43,
+    "price": 362.57,
     "currency": "USD",
-    "market_time": "2026-12-14T17:24:36+01:00",
+    "market_time": "2026-12-14T22:00:00+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,36 @@
   ],
   "news": [
     {
+      "title": "First Look: Tesla's New On-Screen Seat, Steering & Mirror Controls [VIDEO]",
+      "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video",
+      "published_at": "2026-12-14T23:03:00+01:00"
+    },
+    {
+      "title": "Tesla Tops Consumer Reports' Owner Satisfaction Rankings",
+      "url": "https://www.notateslaapp.com/news/5199/tesla-tops-consumer-reports-owner-satisfaction-rankings",
+      "published_at": "2026-12-14T21:56:00+01:00"
+    },
+    {
+      "title": "Tesla Retires Voice Commands, Grok No Longer Requires Premium Connectivity",
+      "url": "https://www.notateslaapp.com/news/5198/tesla-retires-voice-commands-grok-now-opens-with-one-tap",
+      "published_at": "2026-12-14T21:05:00+01:00"
+    },
+    {
+      "title": "Tesla FSD V15.1.1 Reaches Model 3/Y & Cybertruck, Wide Release Soon",
+      "url": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release",
+      "published_at": "2026-12-14T20:19:00+01:00"
+    },
+    {
+      "title": "New Features in Tesla FSD V15.1.1: Santa Mode Reality View, Home Garage Parking, Mini Map & More",
+      "url": "https://www.notateslaapp.com/news/5196/new-features-in-tesla-fsd-v1511-santa-mode-reality-view-home-garage-parking-mini-map-more",
+      "published_at": "2026-12-14T19:29:00+01:00"
+    },
+    {
+      "title": "Tesla App 4.63.5: Play Music Through App, Upload Decals, Game Controller, Unreal Visuals and More",
+      "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.63.5/release-notes",
+      "published_at": "2026-12-14T17:14:51+01:00"
+    },
+    {
       "title": "FSD V15’s Undocumented Features Tesla Didn’t Tell You About",
       "url": "https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn",
       "published_at": "2026-12-13T16:00:00+01:00"
@@ -37014,39 +37044,21 @@
       "title": "Tesla FSD V15.1.1 With Holiday Update Release Notes (2026.44.25.6)",
       "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes",
       "published_at": "2026-12-13T14:15:05+01:00"
-    },
-    {
-      "title": "First Look at the Tesla App’s New Game Controller Feature and How It Works [VIDEO]",
-      "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video",
-      "published_at": "2026-12-13T03:27:00+01:00"
-    },
-    {
-      "title": "First Look at Grok Text Messaging in Tesla's 2026 Holiday Update [VIDEO]",
-      "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video",
-      "published_at": "2026-12-13T00:06:00+01:00"
-    },
-    {
-      "title": "First Look: Holiday Update Lets You Search and Play Music From the Tesla App",
-      "url": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app",
-      "published_at": "2026-12-12T23:32:00+01:00"
-    },
-    {
-      "title": "First Look at New Santa Mode in Tesla's 2026 Holiday Update [VIDEO]",
-      "url": "https://www.notateslaapp.com/news/5182/first-look-at-new-santa-mode-in-teslas-2026-holiday-update-video",
-      "published_at": "2026-12-12T22:35:00+01:00"
-    },
-    {
-      "title": "Tesla Update 2026.44.25 Release Notes (Holiday Update)",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes",
-      "published_at": "2026-12-12T18:30:35+01:00"
-    },
-    {
-      "title": "Tesla Announces Its Launching FSD in Four South American Countries",
-      "url": "https://www.notateslaapp.com/news/5179/tesla-announces-its-launching-fsd-in-four-south-american-countries",
-      "published_at": "2026-12-12T15:59:00+01:00"
     }
   ],
   "regional_news": [
+    {
+      "title": "Aktuell: EU-Mehrheit für Tesla-System Assisted Driving – Software bereit, Warten auf Beschluss",
+      "url": "https://teslamag.de/news/tesla-assistenz-system-tad-eu-mehrheit-genehmigt-software-bereit-67986",
+      "published_at": "2026-12-15T12:50:35+01:00",
+      "source": "TeslaMag.de"
+    },
+    {
+      "title": "Aktuell: EU vor Votum über Tesla-Assistenz TAD – Minister Bilger sieht gute Konsens-Chancen",
+      "url": "https://teslamag.de/news/tesla-assistent-tad-kommission-eu-zulassung-veraendert-werden-67880",
+      "published_at": "2026-12-14T20:16:30+01:00",
+      "source": "TeslaMag.de"
+    },
     {
       "title": "Tesla-Woche 50/26: Antrag für Grünheide, AfD lockt Musk, Winter-Reichweiten, Rivian R2-D2",
       "url": "https://teslamag.de/news/tesla-50-26-gruenheide-antrag-afd-lockt-musk-winter-reichweiten-rivian-r2-d2-67975",
@@ -37090,12 +37102,6 @@
       "source": "TeslaMag.de"
     },
     {
-      "title": "Aktuell: Tesla-Assistent TAD muss laut EU-Kommission vor Zulassung verändert werden",
-      "url": "https://teslamag.de/news/tesla-assistent-tad-kommission-eu-zulassung-veraendert-werden-67880",
-      "published_at": "2026-12-02T07:16:30+01:00",
-      "source": "TeslaMag.de"
-    },
-    {
       "title": "Aktuell: SpaceX-Angebot für Tesla noch diese Woche möglich, Knackpunkt Aktien-Prämie",
       "url": "https://teslamag.de/news/spacex-angebot-tesla-diese-woche-moeglich-knackpunkt-aktien-praemie-67877",
       "published_at": "2026-11-30T12:00:28+01:00",
@@ -37112,22 +37118,16 @@
       "url": "https://teslamag.de/news/tesla-uebernimmt-laut-bericht-220-beschaeftigte-von-kriselndem-maschinenbauer-emag-67841",
       "published_at": "2026-11-27T11:11:14+01:00",
       "source": "TeslaMag.de"
-    },
-    {
-      "title": "Aktuell: Elektroautos in Europa immer beliebter, Tesla-Wachstum bis Oktober über Durchschnitt",
-      "url": "https://teslamag.de/news/elektroautos-europa-immer-beliebter-tesla-bis-oktober-ueber-durchschnitt-67837",
-      "published_at": "2026-11-25T07:27:01+01:00",
-      "source": "TeslaMag.de"
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xb4 in position 1: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xb9 in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-14T17:24:31+01:00",
+  "superchargers_updated_at": "2026-12-15T13:53:03+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-14T17:24:31+01:00",
-  "regional_news_updated_at": "2026-12-14T17:24:31+01:00",
-  "fuel_prices_updated_at": "2026-12-14T17:24:31+01:00",
-  "tesla_stock_updated_at": "2026-12-14T17:24:31+01:00"
+  "news_updated_at": "2026-12-15T13:53:03+01:00",
+  "regional_news_updated_at": "2026-12-15T13:53:03+01:00",
+  "fuel_prices_updated_at": "2026-12-15T13:53:03+01:00",
+  "tesla_stock_updated_at": "2026-12-15T13:53:03+01:00"
 }
