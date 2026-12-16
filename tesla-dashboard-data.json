@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-16T18:05:47+01:00",
+  "checked_at": "2026-12-17T00:24:31+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-16T18:05:47+01:00",
+    "checked_at": "2026-12-17T00:24:31+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.812,
-    "diesel": 2.012,
-    "e5_updated_at": "2026-12-16T17:40+01:00",
-    "diesel_updated_at": "2026-12-16T17:40+01:00",
+    "e5": 1.831,
+    "diesel": 2.03,
+    "e5_updated_at": "2026-12-16T23:50+01:00",
+    "diesel_updated_at": "2026-12-16T23:50+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-16T18:05:47+01:00",
+    "checked_at": "2026-12-17T00:24:31+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 363.21,
+    "price": 363.56,
     "currency": "USD",
-    "market_time": "2026-12-16T18:05:51+01:00",
+    "market_time": "2026-12-16T22:00:01+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,11 @@
   ],
   "news": [
     {
+      "title": "Tesla’s 2026 Holiday Update: Requirements for Each Feature",
+      "url": "https://www.notateslaapp.com/news/5203/teslas-2026-holiday-update-feature-by-feature-and-model-by-model",
+      "published_at": "2026-12-16T18:19:00+01:00"
+    },
+    {
       "title": "Everything New with Grok in Tesla's Holiday Update: New Voices, No Wake Word on Intel, Premium Connectivity Not Required",
       "url": "https://www.notateslaapp.com/news/5208/everything-new-with-grok-in-teslas-holiday-update-more-voices-works-without-premium-connectivity-more",
       "published_at": "2026-12-16T00:57:00+01:00"
@@ -37039,11 +37044,6 @@
       "title": "First Look: Tesla's New On-Screen Seat, Steering & Mirror Controls [VIDEO]",
       "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video",
       "published_at": "2026-12-14T23:03:00+01:00"
-    },
-    {
-      "title": "Tesla Tops Consumer Reports' Owner Satisfaction Rankings",
-      "url": "https://www.notateslaapp.com/news/5199/tesla-tops-consumer-reports-owner-satisfaction-rankings",
-      "published_at": "2026-12-14T21:56:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xce in position 2: invalid continuation byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xbb in position 2: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-16T18:05:47+01:00",
+  "superchargers_updated_at": "2026-12-17T00:24:31+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-16T18:05:47+01:00",
-  "regional_news_updated_at": "2026-12-16T18:05:47+01:00",
-  "fuel_prices_updated_at": "2026-12-16T18:05:47+01:00",
-  "tesla_stock_updated_at": "2026-12-16T18:05:47+01:00"
+  "news_updated_at": "2026-12-17T00:24:31+01:00",
+  "regional_news_updated_at": "2026-12-17T00:24:31+01:00",
+  "fuel_prices_updated_at": "2026-12-17T00:24:31+01:00",
+  "tesla_stock_updated_at": "2026-12-17T00:24:31+01:00"
 }
