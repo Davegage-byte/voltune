@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-17T17:30:12+01:00",
+  "checked_at": "2026-12-17T21:42:28+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-17T17:30:12+01:00",
+    "checked_at": "2026-12-17T21:42:28+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
     "e5": 1.838,
-    "diesel": 2.044,
-    "e5_updated_at": "2026-12-17T17:05+01:00",
-    "diesel_updated_at": "2026-12-17T17:05+01:00",
+    "diesel": 2.043,
+    "e5_updated_at": "2026-12-17T21:10+01:00",
+    "diesel_updated_at": "2026-12-17T21:10+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-17T17:30:12+01:00",
+    "checked_at": "2026-12-17T21:42:28+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 377.15,
+    "price": 376.22,
     "currency": "USD",
-    "market_time": "2026-12-17T17:30:16+01:00",
+    "market_time": "2026-12-17T21:42:32+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,16 @@
   ],
   "news": [
     {
+      "title": "Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027",
+      "url": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
+      "published_at": "2026-12-17T18:59:00+01:00"
+    },
+    {
+      "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
+      "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+      "published_at": "2026-12-17T18:20:00+01:00"
+    },
+    {
       "title": "Tesla’s TIDAL App Now Downloads Lossless Music Without Wi-Fi",
       "url": "https://www.notateslaapp.com/news/5212/teslas-tidal-app-now-downloads-lossless-music-without-wi-fi",
       "published_at": "2026-12-17T16:34:00+01:00"
@@ -37034,16 +37044,6 @@
       "title": "Everything New with Grok in Tesla's Holiday Update: New Voices, No Wake Word on Intel, Premium Connectivity Not Required",
       "url": "https://www.notateslaapp.com/news/5208/everything-new-with-grok-in-teslas-holiday-update-more-voices-works-without-premium-connectivity-more",
       "published_at": "2026-12-16T00:57:00+01:00"
-    },
-    {
-      "title": "Tesla’s Santa Mode Now Greets People Who Walk Up to Your Car",
-      "url": "https://www.notateslaapp.com/news/5207/teslas-santa-mode-now-greets-people-who-walk-up-to-your-car",
-      "published_at": "2026-12-15T23:44:00+01:00"
-    },
-    {
-      "title": "Musk: Tesla FSD Approval in the U.K. ‘Probably’ Coming by March 2027",
-      "url": "https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027",
-      "published_at": "2026-12-15T22:42:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xe4 in position 4: invalid continuation byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xf7 in position 2: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-17T17:30:12+01:00",
+  "superchargers_updated_at": "2026-12-17T21:42:28+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-17T17:30:12+01:00",
-  "regional_news_updated_at": "2026-12-17T17:30:12+01:00",
-  "fuel_prices_updated_at": "2026-12-17T17:30:12+01:00",
-  "tesla_stock_updated_at": "2026-12-17T17:30:12+01:00"
+  "news_updated_at": "2026-12-17T21:42:28+01:00",
+  "regional_news_updated_at": "2026-12-17T21:42:28+01:00",
+  "fuel_prices_updated_at": "2026-12-17T21:42:28+01:00",
+  "tesla_stock_updated_at": "2026-12-17T21:42:28+01:00"
 }
