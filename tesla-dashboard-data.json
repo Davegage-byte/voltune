@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-19T19:17:37+01:00",
+  "checked_at": "2026-12-19T22:26:55+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-19T19:17:37+01:00",
+    "checked_at": "2026-12-19T22:26:55+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.775,
-    "diesel": 2.002,
-    "e5_updated_at": "2026-12-19T18:50+01:00",
-    "diesel_updated_at": "2026-12-19T18:50+01:00",
+    "e5": 1.79,
+    "diesel": 2.014,
+    "e5_updated_at": "2026-12-19T22:00+01:00",
+    "diesel_updated_at": "2026-12-19T22:00+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-19T19:17:37+01:00",
+    "checked_at": "2026-12-19T22:26:55+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,11 @@
   ],
   "news": [
     {
+      "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
+      "url": "https://www.notateslaapp.com/news/5222/grok-engineer-promises-shorter-replies-for-tesla-texting",
+      "published_at": "2026-12-19T19:45:00+01:00"
+    },
+    {
       "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
       "url": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
       "published_at": "2026-12-19T17:22:00+01:00"
@@ -37039,11 +37044,6 @@
       "title": "Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027",
       "url": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
       "published_at": "2026-12-17T18:59:00+01:00"
-    },
-    {
-      "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
-      "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
-      "published_at": "2026-12-17T18:20:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xf3 in position 3: invalid continuation byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x90 in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-19T19:17:37+01:00",
+  "superchargers_updated_at": "2026-12-19T22:26:55+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-19T19:17:37+01:00",
-  "regional_news_updated_at": "2026-12-19T19:17:37+01:00",
-  "fuel_prices_updated_at": "2026-12-19T19:17:37+01:00",
-  "tesla_stock_updated_at": "2026-12-19T19:17:37+01:00"
+  "news_updated_at": "2026-12-19T22:26:55+01:00",
+  "regional_news_updated_at": "2026-12-19T22:26:55+01:00",
+  "fuel_prices_updated_at": "2026-12-19T22:26:55+01:00",
+  "tesla_stock_updated_at": "2026-12-19T22:26:55+01:00"
 }
