@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-21T18:15:31+01:00",
+  "checked_at": "2026-12-22T00:36:16+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-21T18:15:31+01:00",
+    "checked_at": "2026-12-22T00:36:16+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.806,
-    "diesel": 2.025,
-    "e5_updated_at": "2026-12-21T17:50+01:00",
-    "diesel_updated_at": "2026-12-21T17:50+01:00",
+    "e5": 1.819,
+    "diesel": 2.042,
+    "e5_updated_at": "2026-12-22T00:10+01:00",
+    "diesel_updated_at": "2026-12-22T00:10+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-21T18:15:31+01:00",
+    "checked_at": "2026-12-22T00:36:16+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 393.39,
+    "price": 391.54,
     "currency": "USD",
-    "market_time": "2026-12-21T18:15:36+01:00",
+    "market_time": "2026-12-21T22:00:01+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,21 @@
   ],
   "news": [
     {
+      "title": "SpaceX and Elon Musk Donate Shares to 9.2 Million U.S. Kids",
+      "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+      "published_at": "2026-12-21T20:34:00+01:00"
+    },
+    {
+      "title": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
+      "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+      "published_at": "2026-12-21T20:12:00+01:00"
+    },
+    {
+      "title": "Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout",
+      "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+      "published_at": "2026-12-21T18:17:00+01:00"
+    },
+    {
       "title": "First Look at Tesla’s New Rear and Side Camera View [VIDEO]",
       "url": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
       "published_at": "2026-12-21T15:30:00+01:00"
@@ -37029,21 +37044,6 @@
       "title": "Tesla Is Replacing SiriusXM Satellite App With Streaming",
       "url": "https://www.notateslaapp.com/news/5219/tesla-is-replacing-siriusxm-satellite-app-with-streaming",
       "published_at": "2026-12-19T16:49:00+01:00"
-    },
-    {
-      "title": "Tesla Engineer Says Full-Screen Map Improvements Are Coming",
-      "url": "https://www.notateslaapp.com/news/5218/tesla-engineer-says-full-screen-map-improvements-are-coming",
-      "published_at": "2026-12-19T15:39:00+01:00"
-    },
-    {
-      "title": "Tesla Improves Santa Mode With Snow in Reality View [VIDEO]",
-      "url": "https://www.notateslaapp.com/news/5217/tesla-improves-santa-mode-with-snow-in-reality-view-video",
-      "published_at": "2026-12-18T19:11:00+01:00"
-    },
-    {
-      "title": "Tesla Releases FSD V14 Lite in Australia & New Zealand",
-      "url": "https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand",
-      "published_at": "2026-12-18T17:56:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xf6 in position 1: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x89 in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-21T18:15:31+01:00",
+  "superchargers_updated_at": "2026-12-22T00:36:16+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-21T18:15:31+01:00",
-  "regional_news_updated_at": "2026-12-21T18:15:31+01:00",
-  "fuel_prices_updated_at": "2026-12-21T18:15:31+01:00",
-  "tesla_stock_updated_at": "2026-12-21T18:15:31+01:00"
+  "news_updated_at": "2026-12-22T00:36:16+01:00",
+  "regional_news_updated_at": "2026-12-22T00:36:16+01:00",
+  "fuel_prices_updated_at": "2026-12-22T00:36:16+01:00",
+  "tesla_stock_updated_at": "2026-12-22T00:36:16+01:00"
 }
