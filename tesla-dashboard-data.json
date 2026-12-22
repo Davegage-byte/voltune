@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-22T12:27:27+01:00",
+  "checked_at": "2026-12-22T19:06:53+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-22T12:27:27+01:00",
+    "checked_at": "2026-12-22T19:06:53+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.784,
-    "diesel": 2.009,
-    "e5_updated_at": "2026-12-22T12:00+01:00",
-    "diesel_updated_at": "2026-12-22T12:00+01:00",
+    "e5": 1.798,
+    "diesel": 2.017,
+    "e5_updated_at": "2026-12-22T18:40+01:00",
+    "diesel_updated_at": "2026-12-22T18:40+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-22T12:27:27+01:00",
+    "checked_at": "2026-12-22T19:06:53+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 391.54,
+    "price": 389.43,
     "currency": "USD",
-    "market_time": "2026-12-21T22:00:01+01:00",
+    "market_time": "2026-12-22T19:06:56+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,11 @@
   ],
   "news": [
     {
+      "title": "Tesla FSD Launches in Germany Ahead of EU-Wide Rollout",
+      "url": "https://www.notateslaapp.com/news/5237/tesla-fsd-launches-in-germany-ahead-of-eu-wide-rollout",
+      "published_at": "2026-12-22T17:25:00+01:00"
+    },
+    {
       "title": "SpaceX and Elon Musk Donate Shares to 9.2 Million U.S. Kids",
       "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
       "published_at": "2026-12-21T20:34:00+01:00"
@@ -37039,11 +37044,6 @@
       "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
       "url": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
       "published_at": "2026-12-19T17:22:00+01:00"
-    },
-    {
-      "title": "Tesla Is Replacing SiriusXM Satellite App With Streaming",
-      "url": "https://www.notateslaapp.com/news/5219/tesla-is-replacing-siriusxm-satellite-app-with-streaming",
-      "published_at": "2026-12-19T16:49:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x85 in position 3: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xde in position 1: invalid continuation byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-22T12:27:27+01:00",
+  "superchargers_updated_at": "2026-12-22T19:06:53+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-22T12:27:27+01:00",
-  "regional_news_updated_at": "2026-12-22T12:27:27+01:00",
-  "fuel_prices_updated_at": "2026-12-22T12:27:27+01:00",
-  "tesla_stock_updated_at": "2026-12-22T12:27:27+01:00"
+  "news_updated_at": "2026-12-22T19:06:53+01:00",
+  "regional_news_updated_at": "2026-12-22T19:06:53+01:00",
+  "fuel_prices_updated_at": "2026-12-22T19:06:53+01:00",
+  "tesla_stock_updated_at": "2026-12-22T19:06:53+01:00"
 }
