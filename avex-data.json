@@ -1,21 +1,21 @@
 {
-  "price": "0,38",
-  "free": 7,
+  "price": "0,46",
+  "free": 2,
   "occupied": 1,
-  "offline": 0,
+  "offline": 5,
   "unknown": 0,
   "price_source": "avex",
   "status_source": "adhocladen",
-  "price_checked_at": "2026-12-24T09:03:24+01:00",
-  "status_checked_at": "2026-12-24T09:03:24+01:00",
-  "price_changed_at": "2026-12-24T09:03:24+01:00",
-  "updated": "09:03",
-  "checked_at": "2026-12-24T09:03:24+01:00",
+  "price_checked_at": "2026-12-24T16:37:17+01:00",
+  "status_checked_at": "2026-12-24T16:37:17+01:00",
+  "price_changed_at": "2026-12-24T16:37:17+01:00",
+  "updated": "16:37",
+  "checked_at": "2026-12-24T16:37:17+01:00",
   "scraper_version": "2026-09-23-v6",
   "price_fresh": true,
   "status_fresh": false,
-  "price_valid_from": "2026-12-24T07:30:00+00:00",
-  "price_valid_to": "2026-12-24T08:30:00+00:00",
+  "price_valid_from": "2026-12-24T14:45:00+00:00",
+  "price_valid_to": "2026-12-24T22:45:00+00:00",
   "price_schedule": [
     {
       "valid_from": "2026-12-23T23:00:00+00:00",
@@ -65,6 +65,41 @@
     {
       "valid_from": "2026-12-24T22:45:00+00:00",
       "valid_to": "2026-12-24T23:00:00+00:00",
+      "price": 0.44
+    },
+    {
+      "valid_from": "2026-12-24T23:00:00+00:00",
+      "valid_to": "2026-12-24T23:45:00+00:00",
+      "price": 0.44
+    },
+    {
+      "valid_from": "2026-12-24T23:45:00+00:00",
+      "valid_to": "2026-12-25T07:15:00+00:00",
+      "price": 0.42
+    },
+    {
+      "valid_from": "2026-12-25T07:15:00+00:00",
+      "valid_to": "2026-12-25T08:15:00+00:00",
+      "price": 0.44
+    },
+    {
+      "valid_from": "2026-12-25T08:15:00+00:00",
+      "valid_to": "2026-12-25T15:15:00+00:00",
+      "price": 0.46
+    },
+    {
+      "valid_from": "2026-12-25T15:15:00+00:00",
+      "valid_to": "2026-12-25T20:30:00+00:00",
+      "price": 0.48
+    },
+    {
+      "valid_from": "2026-12-25T20:30:00+00:00",
+      "valid_to": "2026-12-25T22:45:00+00:00",
+      "price": 0.46
+    },
+    {
+      "valid_from": "2026-12-25T22:45:00+00:00",
+      "valid_to": "2026-12-25T23:00:00+00:00",
       "price": 0.44
     }
   ],
@@ -124,6 +159,41 @@
           "valid_from": "2026-12-24T22:45:00+00:00",
           "valid_to": "2026-12-24T23:00:00+00:00",
           "price": 0.44
+        },
+        {
+          "valid_from": "2026-12-24T23:00:00+00:00",
+          "valid_to": "2026-12-24T23:45:00+00:00",
+          "price": 0.44
+        },
+        {
+          "valid_from": "2026-12-24T23:45:00+00:00",
+          "valid_to": "2026-12-25T07:15:00+00:00",
+          "price": 0.42
+        },
+        {
+          "valid_from": "2026-12-25T07:15:00+00:00",
+          "valid_to": "2026-12-25T08:15:00+00:00",
+          "price": 0.44
+        },
+        {
+          "valid_from": "2026-12-25T08:15:00+00:00",
+          "valid_to": "2026-12-25T15:15:00+00:00",
+          "price": 0.46
+        },
+        {
+          "valid_from": "2026-12-25T15:15:00+00:00",
+          "valid_to": "2026-12-25T20:30:00+00:00",
+          "price": 0.48
+        },
+        {
+          "valid_from": "2026-12-25T20:30:00+00:00",
+          "valid_to": "2026-12-25T22:45:00+00:00",
+          "price": 0.46
+        },
+        {
+          "valid_from": "2026-12-25T22:45:00+00:00",
+          "valid_to": "2026-12-25T23:00:00+00:00",
+          "price": 0.44
         }
       ]
     },
@@ -136,59 +206,59 @@
       "ok": true,
       "url": "https://adhocladen.de/euskirchen/avex-mineraloelhandelsgesellschaft/",
       "data": {
-        "price": 0.35,
+        "price": 0.29,
         "published_at": null,
-        "free": 7,
+        "free": 2,
         "occupied": 1,
-        "offline": 0,
+        "offline": 5,
         "evses": {
           "DE*AVX*E262414": {
             "power_kw": 400,
-            "price": 0.35,
-            "status": "free",
-            "status_age_seconds": 21600
+            "price": 0.29,
+            "status": "offline",
+            "status_age_seconds": 10800
           },
           "DE*AVX*E262415": {
             "power_kw": 400,
-            "price": 0.35,
-            "status": "free",
-            "status_age_seconds": 21600
+            "price": 0.29,
+            "status": "offline",
+            "status_age_seconds": 10800
           },
           "DE*AVX*E262426": {
             "power_kw": 400,
-            "price": 0.35,
+            "price": 0.29,
             "status": "free",
-            "status_age_seconds": 21600
+            "status_age_seconds": 3480
           },
           "DE*AVX*E262427": {
             "power_kw": 400,
-            "price": 0.35,
+            "price": 0.29,
             "status": "free",
-            "status_age_seconds": 21600
+            "status_age_seconds": 10800
           },
           "DE*AVX*E262430": {
             "power_kw": 400,
-            "price": 0.35,
-            "status": "free",
-            "status_age_seconds": 21600
+            "price": 0.29,
+            "status": "offline",
+            "status_age_seconds": 10800
           },
           "DE*AVX*E262431": {
             "power_kw": 400,
-            "price": 0.35,
-            "status": "free",
-            "status_age_seconds": 21600
+            "price": 0.29,
+            "status": "offline",
+            "status_age_seconds": 10800
           },
           "DE*AVX*E262451": {
             "power_kw": 400,
-            "price": 0.35,
-            "status": "occupied",
-            "status_age_seconds": 780
+            "price": 0.29,
+            "status": "offline",
+            "status_age_seconds": 10800
           },
           "DE*AVX*E262452": {
             "power_kw": 400,
-            "price": 0.35,
-            "status": "free",
-            "status_age_seconds": 21600
+            "price": 0.29,
+            "status": "occupied",
+            "status_age_seconds": 960
           }
         }
       }
