@@ -1,82 +1,22 @@
 {
-  "price": "0,39",
-  "free": 7,
-  "occupied": 1,
+  "price": "0,29",
+  "free": 8,
+  "occupied": 0,
   "offline": 0,
   "unknown": 0,
   "price_source": "avex",
   "status_source": "adhocladen",
-  "price_checked_at": "2026-12-23T22:41:15+01:00",
-  "status_checked_at": "2026-12-23T22:41:15+01:00",
-  "price_changed_at": "2026-12-23T22:41:15+01:00",
-  "updated": "22:41",
-  "checked_at": "2026-12-23T22:41:15+01:00",
+  "price_checked_at": "2026-12-24T02:55:05+01:00",
+  "status_checked_at": "2026-12-24T02:55:05+01:00",
+  "price_changed_at": "2026-12-24T02:55:05+01:00",
+  "updated": "02:55",
+  "checked_at": "2026-12-24T02:55:05+01:00",
   "scraper_version": "2026-09-23-v6",
   "price_fresh": true,
   "status_fresh": false,
-  "price_valid_from": "2026-12-23T21:15:00+00:00",
-  "price_valid_to": "2026-12-23T22:15:00+00:00",
+  "price_valid_from": "2026-12-24T01:15:00+00:00",
+  "price_valid_to": "2026-12-24T06:30:00+00:00",
   "price_schedule": [
-    {
-      "valid_from": "2026-12-22T23:00:00+00:00",
-      "valid_to": "2026-12-22T23:30:00+00:00",
-      "price": 0.48
-    },
-    {
-      "valid_from": "2026-12-22T23:30:00+00:00",
-      "valid_to": "2026-12-23T01:45:00+00:00",
-      "price": 0.5
-    },
-    {
-      "valid_from": "2026-12-23T01:45:00+00:00",
-      "valid_to": "2026-12-23T05:30:00+00:00",
-      "price": 0.48
-    },
-    {
-      "valid_from": "2026-12-23T05:30:00+00:00",
-      "valid_to": "2026-12-23T09:45:00+00:00",
-      "price": 0.5
-    },
-    {
-      "valid_from": "2026-12-23T09:45:00+00:00",
-      "valid_to": "2026-12-23T11:45:00+00:00",
-      "price": 0.48
-    },
-    {
-      "valid_from": "2026-12-23T11:45:00+00:00",
-      "valid_to": "2026-12-23T15:45:00+00:00",
-      "price": 0.46
-    },
-    {
-      "valid_from": "2026-12-23T15:45:00+00:00",
-      "valid_to": "2026-12-23T18:15:00+00:00",
-      "price": 0.48
-    },
-    {
-      "valid_from": "2026-12-23T18:15:00+00:00",
-      "valid_to": "2026-12-23T19:15:00+00:00",
-      "price": 0.46
-    },
-    {
-      "valid_from": "2026-12-23T19:15:00+00:00",
-      "valid_to": "2026-12-23T20:15:00+00:00",
-      "price": 0.43
-    },
-    {
-      "valid_from": "2026-12-23T20:15:00+00:00",
-      "valid_to": "2026-12-23T21:15:00+00:00",
-      "price": 0.41
-    },
-    {
-      "valid_from": "2026-12-23T21:15:00+00:00",
-      "valid_to": "2026-12-23T22:15:00+00:00",
-      "price": 0.39
-    },
-    {
-      "valid_from": "2026-12-23T22:15:00+00:00",
-      "valid_to": "2026-12-23T23:00:00+00:00",
-      "price": 0.35
-    },
     {
       "valid_from": "2026-12-23T23:00:00+00:00",
       "valid_to": "2026-12-23T23:15:00+00:00",
@@ -135,66 +75,6 @@
       "ok": true,
       "url": "https://e-preis.avex-tankstellen.de",
       "data": [
-        {
-          "valid_from": "2026-12-22T23:00:00+00:00",
-          "valid_to": "2026-12-22T23:30:00+00:00",
-          "price": 0.48
-        },
-        {
-          "valid_from": "2026-12-22T23:30:00+00:00",
-          "valid_to": "2026-12-23T01:45:00+00:00",
-          "price": 0.5
-        },
-        {
-          "valid_from": "2026-12-23T01:45:00+00:00",
-          "valid_to": "2026-12-23T05:30:00+00:00",
-          "price": 0.48
-        },
-        {
-          "valid_from": "2026-12-23T05:30:00+00:00",
-          "valid_to": "2026-12-23T09:45:00+00:00",
-          "price": 0.5
-        },
-        {
-          "valid_from": "2026-12-23T09:45:00+00:00",
-          "valid_to": "2026-12-23T11:45:00+00:00",
-          "price": 0.48
-        },
-        {
-          "valid_from": "2026-12-23T11:45:00+00:00",
-          "valid_to": "2026-12-23T15:45:00+00:00",
-          "price": 0.46
-        },
-        {
-          "valid_from": "2026-12-23T15:45:00+00:00",
-          "valid_to": "2026-12-23T18:15:00+00:00",
-          "price": 0.48
-        },
-        {
-          "valid_from": "2026-12-23T18:15:00+00:00",
-          "valid_to": "2026-12-23T19:15:00+00:00",
-          "price": 0.46
-        },
-        {
-          "valid_from": "2026-12-23T19:15:00+00:00",
-          "valid_to": "2026-12-23T20:15:00+00:00",
-          "price": 0.43
-        },
-        {
-          "valid_from": "2026-12-23T20:15:00+00:00",
-          "valid_to": "2026-12-23T21:15:00+00:00",
-          "price": 0.41
-        },
-        {
-          "valid_from": "2026-12-23T21:15:00+00:00",
-          "valid_to": "2026-12-23T22:15:00+00:00",
-          "price": 0.39
-        },
-        {
-          "valid_from": "2026-12-23T22:15:00+00:00",
-          "valid_to": "2026-12-23T23:00:00+00:00",
-          "price": 0.35
-        },
         {
           "valid_from": "2026-12-23T23:00:00+00:00",
           "valid_to": "2026-12-23T23:15:00+00:00",
@@ -258,57 +138,57 @@
       "data": {
         "price": 0.35,
         "published_at": null,
-        "free": 7,
-        "occupied": 1,
+        "free": 8,
+        "occupied": 0,
         "offline": 0,
         "evses": {
           "DE*AVX*E262414": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 32400
+            "status_age_seconds": 960
           },
           "DE*AVX*E262415": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 25200
+            "status_age_seconds": 960
           },
           "DE*AVX*E262426": {
             "power_kw": 400,
             "price": 0.35,
-            "status": "occupied",
-            "status_age_seconds": 120
+            "status": "free",
+            "status_age_seconds": 960
           },
           "DE*AVX*E262427": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 21600
+            "status_age_seconds": 960
           },
           "DE*AVX*E262430": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 32400
+            "status_age_seconds": 960
           },
           "DE*AVX*E262431": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 3600
+            "status_age_seconds": 960
           },
           "DE*AVX*E262451": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 10800
+            "status_age_seconds": 960
           },
           "DE*AVX*E262452": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 7200
+            "status_age_seconds": 960
           }
         }
       }
