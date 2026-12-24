@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-24T02:55:05+01:00",
+  "checked_at": "2026-12-24T09:03:24+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-24T02:55:05+01:00",
+    "checked_at": "2026-12-24T09:03:24+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.828,
-    "diesel": 2.056,
-    "e5_updated_at": "2026-12-24T02:25+01:00",
-    "diesel_updated_at": "2026-12-24T02:25+01:00",
+    "e5": 1.799,
+    "diesel": 2.026,
+    "e5_updated_at": "2026-12-24T08:35+01:00",
+    "diesel_updated_at": "2026-12-24T08:35+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-24T02:55:05+01:00",
+    "checked_at": "2026-12-24T09:03:24+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37048,6 +37048,12 @@
   ],
   "regional_news": [
     {
+      "title": "Aktuell: Tesla Cybercab „fährt sich selbst“ zu erstem Kunden – und parkt auf falscher Seite",
+      "url": "https://teslamag.de/news/tesla-cybercab-faehrt-selbst-erster-kunde-parkt-falsche-seite-68114",
+      "published_at": "2026-12-24T08:57:57+01:00",
+      "source": "TeslaMag.de"
+    },
+    {
       "title": "Aktuell: Tesla darf Teile von Emag übernehmen, Musk will in Deutschland noch mehr einkaufen",
       "url": "https://teslamag.de/news/tesla-darf-emag-teile-uebernehmen-musk-deutschland-weiter-einkaufen-68100",
       "published_at": "2026-12-23T14:02:22+01:00",
@@ -37112,22 +37118,16 @@
       "url": "https://teslamag.de/news/tesla-assistent-tad-kommission-eu-zulassung-veraendert-werden-67880",
       "published_at": "2026-12-14T20:16:30+01:00",
       "source": "TeslaMag.de"
-    },
-    {
-      "title": "Tesla-Woche 50/26: Antrag für Grünheide, AfD lockt Musk, Winter-Reichweiten, Rivian R2-D2",
-      "url": "https://teslamag.de/news/tesla-50-26-gruenheide-antrag-afd-lockt-musk-winter-reichweiten-rivian-r2-d2-67975",
-      "published_at": "2026-12-13T07:14:10+01:00",
-      "source": "TeslaMag.de"
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x84 in position 4: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xa7 in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-24T02:55:05+01:00",
+  "superchargers_updated_at": "2026-12-24T09:03:24+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-24T02:55:05+01:00",
-  "regional_news_updated_at": "2026-12-24T02:55:05+01:00",
-  "fuel_prices_updated_at": "2026-12-24T02:55:05+01:00",
-  "tesla_stock_updated_at": "2026-12-24T02:55:05+01:00"
+  "news_updated_at": "2026-12-24T09:03:24+01:00",
+  "regional_news_updated_at": "2026-12-24T09:03:24+01:00",
+  "fuel_prices_updated_at": "2026-12-24T09:03:24+01:00",
+  "tesla_stock_updated_at": "2026-12-24T09:03:24+01:00"
 }
