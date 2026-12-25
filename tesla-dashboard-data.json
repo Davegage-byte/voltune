@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-25T15:43:41+01:00",
+  "checked_at": "2026-12-25T21:11:45+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-25T15:43:41+01:00",
+    "checked_at": "2026-12-25T21:11:45+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.838,
-    "diesel": 2.061,
-    "e5_updated_at": "2026-12-25T15:15+01:00",
-    "diesel_updated_at": "2026-12-25T15:15+01:00",
+    "e5": 1.817,
+    "diesel": 2.045,
+    "e5_updated_at": "2026-12-25T20:45+01:00",
+    "diesel_updated_at": "2026-12-25T20:45+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-25T15:43:41+01:00",
+    "checked_at": "2026-12-25T21:11:45+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,11 @@
   ],
   "news": [
     {
+      "title": "Tesla's Holiday Update Leaves an Extra Gift Under the Tree for Model S/X Owners",
+      "url": "https://www.notateslaapp.com/news/5254/teslas-holiday-update-leaves-an-extra-gift-under-the-tree-for-model-sx-owners",
+      "published_at": "2026-12-25T17:18:00+01:00"
+    },
+    {
       "title": "Tesla Engineer Explains How the New Mobile Game Controller Was Made",
       "url": "https://www.notateslaapp.com/news/5253/tesla-engineer-explains-how-the-new-mobile-game-controller-was-made",
       "published_at": "2026-12-24T23:14:00+01:00"
@@ -37039,11 +37044,6 @@
       "title": "Tesla FSD Engineer Confirms Tap-to-Drive Is Coming Soon",
       "url": "https://www.notateslaapp.com/news/5247/tesla-fsd-engineer-confirms-tap-to-drive-is-coming-soon",
       "published_at": "2026-12-23T23:40:00+01:00"
-    },
-    {
-      "title": "First Look at Owning a Cybercab in the Tesla App [VIDEO]",
-      "url": "https://www.notateslaapp.com/news/5246/first-look-at-owning-a-cybercab-in-the-tesla-app-video",
-      "published_at": "2026-12-23T22:55:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x9d in position 4: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xcb in position 1: invalid continuation byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-25T15:43:41+01:00",
+  "superchargers_updated_at": "2026-12-25T21:11:45+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-25T15:43:41+01:00",
-  "regional_news_updated_at": "2026-12-25T15:43:41+01:00",
-  "fuel_prices_updated_at": "2026-12-25T15:43:41+01:00",
-  "tesla_stock_updated_at": "2026-12-25T15:43:41+01:00"
+  "news_updated_at": "2026-12-25T21:11:45+01:00",
+  "regional_news_updated_at": "2026-12-25T21:11:45+01:00",
+  "fuel_prices_updated_at": "2026-12-25T21:11:45+01:00",
+  "tesla_stock_updated_at": "2026-12-25T21:11:45+01:00"
 }
