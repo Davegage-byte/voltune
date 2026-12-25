@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-24T21:50:15+01:00",
+  "checked_at": "2026-12-25T01:53:42+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-24T21:50:15+01:00",
+    "checked_at": "2026-12-25T01:53:42+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.818,
-    "diesel": 2.044,
-    "e5_updated_at": "2026-12-24T21:25+01:00",
-    "diesel_updated_at": "2026-12-24T21:25+01:00",
+    "e5": 1.831,
+    "diesel": 2.059,
+    "e5_updated_at": "2026-12-25T01:20+01:00",
+    "diesel_updated_at": "2026-12-25T01:20+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-24T21:50:15+01:00",
+    "checked_at": "2026-12-25T01:53:42+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,16 @@
   ],
   "news": [
     {
+      "title": "Tesla Engineer Explains How the New Mobile Game Controller Was Made",
+      "url": "https://www.notateslaapp.com/news/5253/tesla-engineer-explains-how-the-new-mobile-game-controller-was-made",
+      "published_at": "2026-12-24T23:14:00+01:00"
+    },
+    {
+      "title": "How Tesla’s Manual Cybercab Controls Look and Work",
+      "url": "https://www.notateslaapp.com/news/5252/how-teslas-manual-cybercab-controls-look-and-work",
+      "published_at": "2026-12-24T22:28:00+01:00"
+    },
+    {
       "title": "Tesla FSD V15.2 Adds Tap-to-Park in Reality View, Lets You Choose to Back In or Pull In",
       "url": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in",
       "published_at": "2026-12-24T21:19:00+01:00"
@@ -37034,16 +37044,6 @@
       "title": "First Look at Owning a Cybercab in the Tesla App [VIDEO]",
       "url": "https://www.notateslaapp.com/news/5246/first-look-at-owning-a-cybercab-in-the-tesla-app-video",
       "published_at": "2026-12-23T22:55:00+01:00"
-    },
-    {
-      "title": "Tesla Makes History With First Personal Cybercab Delivery",
-      "url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
-      "published_at": "2026-12-23T20:25:00+01:00"
-    },
-    {
-      "title": "Tesla Redesigns Model S/X UI: Adds Full-Screen Reality View & Parked Visuals, Updates Instrument Cluster",
-      "url": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster",
-      "published_at": "2026-12-23T18:41:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xe2 in position 1: invalid continuation byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xc5 in position 1: invalid continuation byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-24T21:50:15+01:00",
+  "superchargers_updated_at": "2026-12-25T01:53:42+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-24T21:50:15+01:00",
-  "regional_news_updated_at": "2026-12-24T21:50:15+01:00",
-  "fuel_prices_updated_at": "2026-12-24T21:50:15+01:00",
-  "tesla_stock_updated_at": "2026-12-24T21:50:15+01:00"
+  "news_updated_at": "2026-12-25T01:53:42+01:00",
+  "regional_news_updated_at": "2026-12-25T01:53:42+01:00",
+  "fuel_prices_updated_at": "2026-12-25T01:53:42+01:00",
+  "tesla_stock_updated_at": "2026-12-25T01:53:42+01:00"
 }
