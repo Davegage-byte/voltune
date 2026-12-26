@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-26T21:32:07+01:00",
+  "checked_at": "2026-12-27T00:56:54+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-26T21:32:07+01:00",
+    "checked_at": "2026-12-27T00:56:54+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.826,
-    "diesel": 2.054,
-    "e5_updated_at": "2026-12-26T21:05+01:00",
-    "diesel_updated_at": "2026-12-26T21:05+01:00",
+    "e5": 1.837,
+    "diesel": 2.069,
+    "e5_updated_at": "2026-12-27T00:30+01:00",
+    "diesel_updated_at": "2026-12-27T00:30+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-26T21:32:07+01:00",
+    "checked_at": "2026-12-27T00:56:54+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,16 @@
   ],
   "news": [
     {
+      "title": "First Look at Grok FSD Voice Controls in V15.2 [VIDEOS]",
+      "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
+      "published_at": "2026-12-27T00:47:00+01:00"
+    },
+    {
+      "title": "First Look: New Parking Options and Parking Direction in Reality View With FSD V15.2",
+      "url": "https://www.notateslaapp.com/news/5264/first-look-at-new-parking-options-and-parking-direction-in-reality-view-with-fsd-v152-videos",
+      "published_at": "2026-12-26T22:32:00+01:00"
+    },
+    {
       "title": "Tesla Releases FSD V15.2 With Tap-to-Drive and Grok FSD Controls",
       "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
       "published_at": "2026-12-26T20:50:00+01:00"
@@ -37034,16 +37044,6 @@
       "title": "Tesla's Holiday Update Leaves an Extra Gift Under the Tree for Model S/X Owners",
       "url": "https://www.notateslaapp.com/news/5254/teslas-holiday-update-leaves-an-extra-gift-under-the-tree-for-model-sx-owners",
       "published_at": "2026-12-25T17:18:00+01:00"
-    },
-    {
-      "title": "Tesla Engineer Explains How the New Mobile Game Controller Was Made",
-      "url": "https://www.notateslaapp.com/news/5253/tesla-engineer-explains-how-the-new-mobile-game-controller-was-made",
-      "published_at": "2026-12-24T23:14:00+01:00"
-    },
-    {
-      "title": "How Tesla’s Manual Cybercab Controls Look and Work",
-      "url": "https://www.notateslaapp.com/news/5252/how-teslas-manual-cybercab-controls-look-and-work",
-      "published_at": "2026-12-24T22:28:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x97 in position 3: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x9c in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-26T21:32:07+01:00",
+  "superchargers_updated_at": "2026-12-27T00:56:54+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-26T21:32:07+01:00",
-  "regional_news_updated_at": "2026-12-26T21:32:07+01:00",
-  "fuel_prices_updated_at": "2026-12-26T21:32:07+01:00",
-  "tesla_stock_updated_at": "2026-12-26T21:32:07+01:00"
+  "news_updated_at": "2026-12-27T00:56:54+01:00",
+  "regional_news_updated_at": "2026-12-27T00:56:54+01:00",
+  "fuel_prices_updated_at": "2026-12-27T00:56:54+01:00",
+  "tesla_stock_updated_at": "2026-12-27T00:56:54+01:00"
 }
