@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-26T12:18:28+01:00",
+  "checked_at": "2026-12-26T17:53:50+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-26T12:18:28+01:00",
+    "checked_at": "2026-12-26T17:53:50+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.81,
-    "diesel": 2.039,
-    "e5_updated_at": "2026-12-26T11:45+01:00",
-    "diesel_updated_at": "2026-12-26T11:45+01:00",
+    "e5": 1.826,
+    "diesel": 2.054,
+    "e5_updated_at": "2026-12-26T17:20+01:00",
+    "diesel_updated_at": "2026-12-26T17:20+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-26T12:18:28+01:00",
+    "checked_at": "2026-12-26T17:53:50+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,16 @@
   ],
   "news": [
     {
+      "title": "How a Fan’s Roadster Game Ended Up in Every Tesla",
+      "url": "https://www.notateslaapp.com/news/5262/how-a-fans-roadster-game-ended-up-in-every-tesla",
+      "published_at": "2026-12-26T16:00:00+01:00"
+    },
+    {
+      "title": "Tesla FSD V15.2 Release Notes (Update 2026.44.25.15)",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes",
+      "published_at": "2026-12-26T02:50:29+01:00"
+    },
+    {
       "title": "Tesla Updates Semi Software With Update 2026.44.25.9",
       "url": "https://www.notateslaapp.com/news/5261/tesla-updates-tesla-semi-software-with-update-202644259",
       "published_at": "2026-12-25T22:11:00+01:00"
@@ -37034,16 +37044,6 @@
       "title": "Tesla FSD V15.2 Adds Tap-to-Park in Reality View, Lets You Choose to Back In or Pull In",
       "url": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in",
       "published_at": "2026-12-24T21:19:00+01:00"
-    },
-    {
-      "title": "Tesla Launches New Aero Cargo Box for Model Y, Model Y L",
-      "url": "https://www.notateslaapp.com/news/5250/tesla-launches-new-aero-cargo-box-for-model-y-model-y-l",
-      "published_at": "2026-12-24T20:34:00+01:00"
-    },
-    {
-      "title": "Tesla Drops Dumb Summon in FSD V15, Leaving Only ASS",
-      "url": "https://www.notateslaapp.com/news/5249/tesla-drops-dumb-summon-in-fsd-v15-leaving-only-ass",
-      "published_at": "2026-12-24T20:15:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xa6 in position 1: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x8f in position 3: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-26T12:18:28+01:00",
+  "superchargers_updated_at": "2026-12-26T17:53:50+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-26T12:18:28+01:00",
-  "regional_news_updated_at": "2026-12-26T12:18:28+01:00",
-  "fuel_prices_updated_at": "2026-12-26T12:18:28+01:00",
-  "tesla_stock_updated_at": "2026-12-26T12:18:28+01:00"
+  "news_updated_at": "2026-12-26T17:53:50+01:00",
+  "regional_news_updated_at": "2026-12-26T17:53:50+01:00",
+  "fuel_prices_updated_at": "2026-12-26T17:53:50+01:00",
+  "tesla_stock_updated_at": "2026-12-26T17:53:50+01:00"
 }
