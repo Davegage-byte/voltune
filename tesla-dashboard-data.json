@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-27T12:04:19+01:00",
+  "checked_at": "2026-12-27T18:20:05+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-27T12:04:19+01:00",
+    "checked_at": "2026-12-27T18:20:05+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.811,
-    "diesel": 2.041,
-    "e5_updated_at": "2026-12-27T11:30+01:00",
-    "diesel_updated_at": "2026-12-27T11:30+01:00",
+    "e5": 1.827,
+    "diesel": 2.051,
+    "e5_updated_at": "2026-12-27T17:50+01:00",
+    "diesel_updated_at": "2026-12-27T17:50+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-27T12:04:19+01:00",
+    "checked_at": "2026-12-27T18:20:05+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,11 @@
   ],
   "news": [
     {
+      "title": "Tesla FSD V15.2 Cuts Reality View Lag and Improves Graphics",
+      "url": "https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics",
+      "published_at": "2026-12-27T17:00:00+01:00"
+    },
+    {
       "title": "First Look at Grok FSD Voice Controls in V15.2 [VIDEOS]",
       "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
       "published_at": "2026-12-27T00:47:00+01:00"
@@ -37039,11 +37044,6 @@
       "title": "Tesla Model S/X Get Improved Rear Camera With Holiday Update",
       "url": "https://www.notateslaapp.com/news/5260/tesla-model-sx-get-improved-rear-camera-with-holiday-update",
       "published_at": "2026-12-25T21:15:00+01:00"
-    },
-    {
-      "title": "Tesla's Holiday Update Leaves an Extra Gift Under the Tree for Model S/X Owners",
-      "url": "https://www.notateslaapp.com/news/5254/teslas-holiday-update-leaves-an-extra-gift-under-the-tree-for-model-sx-owners",
-      "published_at": "2026-12-25T17:18:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x89 in position 5: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x97 in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-27T12:04:19+01:00",
+  "superchargers_updated_at": "2026-12-27T18:20:05+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-27T12:04:19+01:00",
-  "regional_news_updated_at": "2026-12-27T12:04:19+01:00",
-  "fuel_prices_updated_at": "2026-12-27T12:04:19+01:00",
-  "tesla_stock_updated_at": "2026-12-27T12:04:19+01:00"
+  "news_updated_at": "2026-12-27T18:20:05+01:00",
+  "regional_news_updated_at": "2026-12-27T18:20:05+01:00",
+  "fuel_prices_updated_at": "2026-12-27T18:20:05+01:00",
+  "tesla_stock_updated_at": "2026-12-27T18:20:05+01:00"
 }
