@@ -1,21 +1,21 @@
 {
-  "price": "0,33",
-  "free": 6,
-  "occupied": 2,
+  "price": "0,38",
+  "free": 8,
+  "occupied": 0,
   "offline": 0,
   "unknown": 0,
   "price_source": "avex",
   "status_source": "adhocladen",
-  "price_checked_at": "2026-12-28T09:42:29+01:00",
-  "status_checked_at": "2026-12-28T09:42:29+01:00",
-  "price_changed_at": "2026-12-28T09:42:29+01:00",
-  "updated": "09:42",
-  "checked_at": "2026-12-28T09:42:29+01:00",
+  "price_checked_at": "2026-12-28T20:26:49+01:00",
+  "status_checked_at": "2026-12-28T20:26:49+01:00",
+  "price_changed_at": "2026-12-28T20:26:49+01:00",
+  "updated": "20:26",
+  "checked_at": "2026-12-28T20:26:49+01:00",
   "scraper_version": "2026-09-23-v6",
   "price_fresh": true,
   "status_fresh": false,
-  "price_valid_from": "2026-12-28T08:00:00+00:00",
-  "price_valid_to": "2026-12-28T09:30:00+00:00",
+  "price_valid_from": "2026-12-28T16:15:00+00:00",
+  "price_valid_to": "2026-12-28T20:00:00+00:00",
   "price_schedule": [
     {
       "valid_from": "2026-12-27T23:00:00+00:00",
@@ -65,6 +65,51 @@
     {
       "valid_from": "2026-12-28T22:45:00+00:00",
       "valid_to": "2026-12-28T23:00:00+00:00",
+      "price": 0.33
+    },
+    {
+      "valid_from": "2026-12-28T23:00:00+00:00",
+      "valid_to": "2026-12-28T23:45:00+00:00",
+      "price": 0.33
+    },
+    {
+      "valid_from": "2026-12-28T23:45:00+00:00",
+      "valid_to": "2026-12-29T05:30:00+00:00",
+      "price": 0.31
+    },
+    {
+      "valid_from": "2026-12-29T05:30:00+00:00",
+      "valid_to": "2026-12-29T07:30:00+00:00",
+      "price": 0.33
+    },
+    {
+      "valid_from": "2026-12-29T07:30:00+00:00",
+      "valid_to": "2026-12-29T14:30:00+00:00",
+      "price": 0.35
+    },
+    {
+      "valid_from": "2026-12-29T14:30:00+00:00",
+      "valid_to": "2026-12-29T15:45:00+00:00",
+      "price": 0.37
+    },
+    {
+      "valid_from": "2026-12-29T15:45:00+00:00",
+      "valid_to": "2026-12-29T19:30:00+00:00",
+      "price": 0.39
+    },
+    {
+      "valid_from": "2026-12-29T19:30:00+00:00",
+      "valid_to": "2026-12-29T20:30:00+00:00",
+      "price": 0.37
+    },
+    {
+      "valid_from": "2026-12-29T20:30:00+00:00",
+      "valid_to": "2026-12-29T22:45:00+00:00",
+      "price": 0.35
+    },
+    {
+      "valid_from": "2026-12-29T22:45:00+00:00",
+      "valid_to": "2026-12-29T23:00:00+00:00",
       "price": 0.33
     }
   ],
@@ -124,6 +169,51 @@
           "valid_from": "2026-12-28T22:45:00+00:00",
           "valid_to": "2026-12-28T23:00:00+00:00",
           "price": 0.33
+        },
+        {
+          "valid_from": "2026-12-28T23:00:00+00:00",
+          "valid_to": "2026-12-28T23:45:00+00:00",
+          "price": 0.33
+        },
+        {
+          "valid_from": "2026-12-28T23:45:00+00:00",
+          "valid_to": "2026-12-29T05:30:00+00:00",
+          "price": 0.31
+        },
+        {
+          "valid_from": "2026-12-29T05:30:00+00:00",
+          "valid_to": "2026-12-29T07:30:00+00:00",
+          "price": 0.33
+        },
+        {
+          "valid_from": "2026-12-29T07:30:00+00:00",
+          "valid_to": "2026-12-29T14:30:00+00:00",
+          "price": 0.35
+        },
+        {
+          "valid_from": "2026-12-29T14:30:00+00:00",
+          "valid_to": "2026-12-29T15:45:00+00:00",
+          "price": 0.37
+        },
+        {
+          "valid_from": "2026-12-29T15:45:00+00:00",
+          "valid_to": "2026-12-29T19:30:00+00:00",
+          "price": 0.39
+        },
+        {
+          "valid_from": "2026-12-29T19:30:00+00:00",
+          "valid_to": "2026-12-29T20:30:00+00:00",
+          "price": 0.37
+        },
+        {
+          "valid_from": "2026-12-29T20:30:00+00:00",
+          "valid_to": "2026-12-29T22:45:00+00:00",
+          "price": 0.35
+        },
+        {
+          "valid_from": "2026-12-29T22:45:00+00:00",
+          "valid_to": "2026-12-29T23:00:00+00:00",
+          "price": 0.33
         }
       ]
     },
@@ -136,59 +226,59 @@
       "ok": true,
       "url": "https://adhocladen.de/euskirchen/avex-mineraloelhandelsgesellschaft/",
       "data": {
-        "price": 0.3,
+        "price": 0.29,
         "published_at": null,
-        "free": 6,
-        "occupied": 2,
+        "free": 8,
+        "occupied": 0,
         "offline": 0,
         "evses": {
           "DE*AVX*E262414": {
             "power_kw": 400,
-            "price": 0.3,
-            "status": "occupied",
+            "price": 0.29,
+            "status": "free",
             "status_age_seconds": 7200
           },
           "DE*AVX*E262415": {
             "power_kw": 400,
-            "price": 0.3,
+            "price": 0.29,
             "status": "free",
             "status_age_seconds": 3600
           },
           "DE*AVX*E262426": {
             "power_kw": 400,
-            "price": 0.3,
+            "price": 0.29,
             "status": "free",
             "status_age_seconds": 3600
           },
           "DE*AVX*E262427": {
             "power_kw": 400,
-            "price": 0.3,
+            "price": 0.29,
             "status": "free",
-            "status_age_seconds": 28800
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262430": {
             "power_kw": 400,
-            "price": 0.3,
+            "price": 0.29,
             "status": "free",
-            "status_age_seconds": 3600
+            "status_age_seconds": 21600
           },
           "DE*AVX*E262431": {
             "power_kw": 400,
-            "price": 0.3,
-            "status": "occupied",
-            "status_age_seconds": 1440
+            "price": 0.29,
+            "status": "free",
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262451": {
             "power_kw": 400,
-            "price": 0.3,
+            "price": 0.29,
             "status": "free",
-            "status_age_seconds": 2760
+            "status_age_seconds": 3600
           },
           "DE*AVX*E262452": {
             "power_kw": 400,
-            "price": 0.3,
+            "price": 0.29,
             "status": "free",
-            "status_age_seconds": 28800
+            "status_age_seconds": 10800
           }
         }
       }
