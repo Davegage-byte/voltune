@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-29T03:32:49+01:00",
+  "checked_at": "2026-12-29T10:56:38+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-29T03:32:49+01:00",
+    "checked_at": "2026-12-29T10:56:38+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.827,
-    "diesel": 2.053,
-    "e5_updated_at": "2026-12-29T03:00+01:00",
-    "diesel_updated_at": "2026-12-29T03:00+01:00",
+    "e5": 1.79,
+    "diesel": 2.016,
+    "e5_updated_at": "2026-12-29T10:25+01:00",
+    "diesel_updated_at": "2026-12-29T10:25+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-29T03:32:49+01:00",
+    "checked_at": "2026-12-29T10:56:38+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37048,6 +37048,12 @@
   ],
   "regional_news": [
     {
+      "title": "Tesla-Jahr 2026: FSD-System erreicht Europa, Cybercabs nur in Texas, Rückschläge für Musk",
+      "url": "https://teslamag.de/news/tesla-jahr-2026-fsd-system-europa-cybercabs-nur-texas-niederlagen-musk-68137",
+      "published_at": "2026-12-29T07:19:31+01:00",
+      "source": "TeslaMag.de"
+    },
+    {
       "title": "Tesla-Woche 52/26: TAD in Deutschland, V2L in Europa, Robotaxis Hamburg, private Cybercabs",
       "url": "https://teslamag.de/news/tesla-52-26-tad-deutschland-v2l-europa-robotaxis-hamburg-private-cybercabs-68126",
       "published_at": "2026-12-27T07:02:41+01:00",
@@ -37112,22 +37118,16 @@
       "url": "https://teslamag.de/news/deutsches-ja-tesla-assisted-driving-eu-bestaetigt-kompromiss-grundlage-68012",
       "published_at": "2026-12-16T07:05:18+01:00",
       "source": "TeslaMag.de"
-    },
-    {
-      "title": "Aktuell: EU-Mehrheit für Tesla-System Assisted Driving – Startschuss zur Einführung im Januar",
-      "url": "https://teslamag.de/news/tesla-assistenz-system-tad-eu-mehrheit-genehmigt-software-bereit-67986",
-      "published_at": "2026-12-15T15:40:35+01:00",
-      "source": "TeslaMag.de"
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xaf in position 3: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xac in position 3: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-29T03:32:49+01:00",
+  "superchargers_updated_at": "2026-12-29T10:56:38+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-29T03:32:49+01:00",
-  "regional_news_updated_at": "2026-12-29T03:32:49+01:00",
-  "fuel_prices_updated_at": "2026-12-29T03:32:49+01:00",
-  "tesla_stock_updated_at": "2026-12-29T03:32:49+01:00"
+  "news_updated_at": "2026-12-29T10:56:38+01:00",
+  "regional_news_updated_at": "2026-12-29T10:56:38+01:00",
+  "fuel_prices_updated_at": "2026-12-29T10:56:38+01:00",
+  "tesla_stock_updated_at": "2026-12-29T10:56:38+01:00"
 }
