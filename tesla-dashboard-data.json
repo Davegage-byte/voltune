@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-29T18:40:08+01:00",
+  "checked_at": "2026-12-29T23:50:15+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-29T18:40:08+01:00",
+    "checked_at": "2026-12-29T23:50:15+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.824,
-    "diesel": 2.037,
-    "e5_updated_at": "2026-12-29T18:15+01:00",
-    "diesel_updated_at": "2026-12-29T18:15+01:00",
+    "e5": 1.835,
+    "diesel": 2.047,
+    "e5_updated_at": "2026-12-29T23:25+01:00",
+    "diesel_updated_at": "2026-12-29T23:25+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-29T18:40:08+01:00",
+    "checked_at": "2026-12-29T23:50:15+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 385.34,
+    "price": 384.24,
     "currency": "USD",
-    "market_time": "2026-12-29T18:40:11+01:00",
+    "market_time": "2026-12-29T22:00:00+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,26 @@
   ],
   "news": [
     {
+      "title": "SpaceX Plans Lunarlink, a Starlink-Like Network for the Moon",
+      "url": "https://www.notateslaapp.com/news/5274/spacex-plans-lunarlink-a-starlink-like-network-for-the-moon",
+      "published_at": "2026-12-29T23:35:00+01:00"
+    },
+    {
+      "title": "Musk Says MKBHD Has His Tesla Cybercab: Time to Shave?",
+      "url": "https://www.notateslaapp.com/news/5273/musk-says-mkbhd-has-his-tesla-cybercab-time-to-shave",
+      "published_at": "2026-12-29T21:35:00+01:00"
+    },
+    {
+      "title": "NHTSA's Door Handle Probe Now Covers Nearly Every Tesla",
+      "url": "https://www.notateslaapp.com/news/5272/nhtsas-door-handle-probe-now-covers-nearly-every-tesla",
+      "published_at": "2026-12-29T21:15:00+01:00"
+    },
+    {
+      "title": "Tesla FSD V15.2.1 Coming Before New Year With Speed & Parking Improvements",
+      "url": "https://www.notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
+      "published_at": "2026-12-29T20:06:00+01:00"
+    },
+    {
       "title": "Tesla Engineer: Better FSD Parking Orientation & Other Improvements Are Coming",
       "url": "https://www.notateslaapp.com/news/5270/tesla-engineer-better-fsd-parking-orientation-other-improvements-are-coming",
       "published_at": "2026-12-28T23:50:00+01:00"
@@ -37024,26 +37044,6 @@
       "title": "Tesla FSD Launches in Sweden, Coming Soon to the Middle East",
       "url": "https://www.notateslaapp.com/news/5267/tesla-fsd-launches-in-sweden-coming-soon-to-the-middle-east",
       "published_at": "2026-12-28T20:57:00+01:00"
-    },
-    {
-      "title": "Tesla FSD V15.2 Cuts Reality View Lag and Improves Graphics",
-      "url": "https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics",
-      "published_at": "2026-12-27T17:00:00+01:00"
-    },
-    {
-      "title": "First Look at Grok FSD Voice Controls in V15.2 [VIDEOS]",
-      "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
-      "published_at": "2026-12-27T00:47:00+01:00"
-    },
-    {
-      "title": "First Look: New Parking Options and Parking Direction in Reality View With FSD V15.2",
-      "url": "https://www.notateslaapp.com/news/5264/first-look-at-new-parking-options-and-parking-direction-in-reality-view-with-fsd-v152-videos",
-      "published_at": "2026-12-26T22:32:00+01:00"
-    },
-    {
-      "title": "Tesla Releases FSD V15.2 With Tap-to-Drive and Grok FSD Controls",
-      "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
-      "published_at": "2026-12-26T20:50:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xd2 in position 1: invalid continuation byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xa6 in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-29T18:40:08+01:00",
+  "superchargers_updated_at": "2026-12-29T23:50:15+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-29T18:40:08+01:00",
-  "regional_news_updated_at": "2026-12-29T18:40:08+01:00",
-  "fuel_prices_updated_at": "2026-12-29T18:40:08+01:00",
-  "tesla_stock_updated_at": "2026-12-29T18:40:08+01:00"
+  "news_updated_at": "2026-12-29T23:50:15+01:00",
+  "regional_news_updated_at": "2026-12-29T23:50:15+01:00",
+  "fuel_prices_updated_at": "2026-12-29T23:50:15+01:00",
+  "tesla_stock_updated_at": "2026-12-29T23:50:15+01:00"
 }
