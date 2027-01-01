@@ -6,11 +6,11 @@
   "unknown": 0,
   "price_source": "avex",
   "status_source": "adhocladen",
-  "price_checked_at": "2027-01-01T01:01:49+01:00",
-  "status_checked_at": "2027-01-01T01:01:49+01:00",
+  "price_checked_at": "2027-01-01T07:30:28+01:00",
+  "status_checked_at": "2027-01-01T07:30:28+01:00",
   "price_changed_at": "2027-01-01T01:01:49+01:00",
-  "updated": "01:01",
-  "checked_at": "2027-01-01T01:01:49+01:00",
+  "updated": "07:30",
+  "checked_at": "2027-01-01T07:30:28+01:00",
   "scraper_version": "2026-09-23-v6",
   "price_fresh": true,
   "status_fresh": false,
@@ -116,49 +116,49 @@
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 840
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262415": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 840
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262426": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 840
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262427": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 840
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262430": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 840
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262431": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 840
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262451": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 840
+            "status_age_seconds": 7200
           },
           "DE*AVX*E262452": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 840
+            "status_age_seconds": 7200
           }
         }
       }

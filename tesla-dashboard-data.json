@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2027-01-01T01:01:49+01:00",
+  "checked_at": "2027-01-01T07:30:28+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2027-01-01T01:01:49+01:00",
+    "checked_at": "2027-01-01T07:30:28+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 2.035,
-    "diesel": 2.233,
-    "e5_updated_at": "2027-01-01T00:35+01:00",
-    "diesel_updated_at": "2027-01-01T00:35+01:00",
+    "e5": 2.063,
+    "diesel": 2.257,
+    "e5_updated_at": "2027-01-01T07:05+01:00",
+    "diesel_updated_at": "2027-01-01T07:05+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2027-01-01T01:01:49+01:00",
+    "checked_at": "2027-01-01T07:30:28+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,11 @@
   ],
   "news": [
     {
+      "title": "Tesla FSD Will Soon Honk at Other Drivers and Pedestrians",
+      "url": "https://www.notateslaapp.com/news/5284/tesla-fsd-will-soon-honk-at-other-drivers-and-pedestrians",
+      "published_at": "2027-01-01T01:13:00+01:00"
+    },
+    {
       "title": "Tesla Launches New Track Package for Model 3 Performance: Price & Specs",
       "url": "https://www.notateslaapp.com/news/5283/tesla-launches-new-track-package-for-model-3-performance-price-specs",
       "published_at": "2026-12-31T23:47:00+01:00"
@@ -37039,11 +37044,6 @@
       "title": "Tesla FSD V15.2.1 to Add Home Charger Parking Option That Will Back Your Vehicle In",
       "url": "https://www.notateslaapp.com/news/5277/tesla-fsd-v1521-will-include-a-new-home-charger-option-that-will-back-your-vehicle-in",
       "published_at": "2026-12-30T22:23:00+01:00"
-    },
-    {
-      "title": "Tesla Robotaxi to Become First to Allow Pets on Autonomous Rides",
-      "url": "https://www.notateslaapp.com/news/5276/tesla-robotaxi-to-become-first-to-allow-pets-on-autonomous-rides",
-      "published_at": "2026-12-30T21:48:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xa6 in position 1: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xf3 in position 2: invalid continuation byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2027-01-01T01:01:49+01:00",
+  "superchargers_updated_at": "2027-01-01T07:30:28+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2027-01-01T01:01:49+01:00",
-  "regional_news_updated_at": "2027-01-01T01:01:49+01:00",
-  "fuel_prices_updated_at": "2027-01-01T01:01:49+01:00",
-  "tesla_stock_updated_at": "2027-01-01T01:01:49+01:00"
+  "news_updated_at": "2027-01-01T07:30:28+01:00",
+  "regional_news_updated_at": "2027-01-01T07:30:28+01:00",
+  "fuel_prices_updated_at": "2027-01-01T07:30:28+01:00",
+  "tesla_stock_updated_at": "2027-01-01T07:30:28+01:00"
 }
