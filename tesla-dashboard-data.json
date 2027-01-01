@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2026-12-31T19:58:35+01:00",
+  "checked_at": "2027-01-01T01:01:49+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2026-12-31T19:58:35+01:00",
+    "checked_at": "2027-01-01T01:01:49+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 1.871,
-    "diesel": 2.065,
-    "e5_updated_at": "2026-12-31T19:30+01:00",
-    "diesel_updated_at": "2026-12-31T19:30+01:00",
+    "e5": 2.035,
+    "diesel": 2.233,
+    "e5_updated_at": "2027-01-01T00:35+01:00",
+    "diesel_updated_at": "2027-01-01T00:35+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,14 +51,14 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2026-12-31T19:58:35+01:00",
+    "checked_at": "2027-01-01T01:01:49+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
     "symbol": "TSLA",
-    "price": 387.07,
+    "price": 389.99,
     "currency": "USD",
-    "market_time": "2026-12-31T19:58:38+01:00",
+    "market_time": "2026-12-31T22:00:01+01:00",
     "exchange": "NMS"
   },
   "nrw_supercharger_price_source": {
@@ -37006,6 +37006,16 @@
   ],
   "news": [
     {
+      "title": "Tesla Launches New Track Package for Model 3 Performance: Price & Specs",
+      "url": "https://www.notateslaapp.com/news/5283/tesla-launches-new-track-package-for-model-3-performance-price-specs",
+      "published_at": "2026-12-31T23:47:00+01:00"
+    },
+    {
+      "title": "Tesla Unveils Optimus 3 Playing Soccer on Its Own [VIDEO]",
+      "url": "https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video",
+      "published_at": "2026-12-31T23:22:00+01:00"
+    },
+    {
       "title": "Tesla Q4 2026 Deliveries: What to Expect on Jan. 2",
       "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
       "published_at": "2026-12-31T15:00:00+01:00"
@@ -37034,16 +37044,6 @@
       "title": "Tesla Robotaxi to Become First to Allow Pets on Autonomous Rides",
       "url": "https://www.notateslaapp.com/news/5276/tesla-robotaxi-to-become-first-to-allow-pets-on-autonomous-rides",
       "published_at": "2026-12-30T21:48:00+01:00"
-    },
-    {
-      "title": "Tesla FSD Approved in 3 New Countries in Asia & Middle East",
-      "url": "https://www.notateslaapp.com/news/5275/tesla-fsd-approved-in-3-new-countries-in-asia-middle-east",
-      "published_at": "2026-12-30T20:44:00+01:00"
-    },
-    {
-      "title": "SpaceX Plans Lunarlink, a Starlink-Like Network for the Moon",
-      "url": "https://www.notateslaapp.com/news/5274/spacex-plans-lunarlink-a-starlink-like-network-for-the-moon",
-      "published_at": "2026-12-29T23:35:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xb9 in position 2: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0xa6 in position 1: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2026-12-31T19:58:35+01:00",
+  "superchargers_updated_at": "2027-01-01T01:01:49+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2026-12-31T19:58:35+01:00",
-  "regional_news_updated_at": "2026-12-31T19:58:35+01:00",
-  "fuel_prices_updated_at": "2026-12-31T19:58:35+01:00",
-  "tesla_stock_updated_at": "2026-12-31T19:58:35+01:00"
+  "news_updated_at": "2027-01-01T01:01:49+01:00",
+  "regional_news_updated_at": "2027-01-01T01:01:49+01:00",
+  "fuel_prices_updated_at": "2027-01-01T01:01:49+01:00",
+  "tesla_stock_updated_at": "2027-01-01T01:01:49+01:00"
 }

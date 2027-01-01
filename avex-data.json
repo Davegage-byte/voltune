@@ -1,77 +1,22 @@
 {
-  "price": "0,39",
+  "price": "0,29",
   "free": 8,
   "occupied": 0,
   "offline": 0,
   "unknown": 0,
   "price_source": "avex",
   "status_source": "adhocladen",
-  "price_checked_at": "2026-12-31T19:58:34+01:00",
-  "status_checked_at": "2026-12-31T19:58:34+01:00",
-  "price_changed_at": "2026-12-31T04:42:01+01:00",
-  "updated": "19:58",
-  "checked_at": "2026-12-31T19:58:34+01:00",
+  "price_checked_at": "2027-01-01T01:01:49+01:00",
+  "status_checked_at": "2027-01-01T01:01:49+01:00",
+  "price_changed_at": "2027-01-01T01:01:49+01:00",
+  "updated": "01:01",
+  "checked_at": "2027-01-01T01:01:49+01:00",
   "scraper_version": "2026-09-23-v6",
   "price_fresh": true,
   "status_fresh": false,
-  "price_valid_from": "2026-12-31T18:45:00+00:00",
-  "price_valid_to": "2026-12-31T20:15:00+00:00",
+  "price_valid_from": "2026-12-31T23:15:00+00:00",
+  "price_valid_to": "2027-01-01T12:30:00+00:00",
   "price_schedule": [
-    {
-      "valid_from": "2026-12-30T23:00:00+00:00",
-      "valid_to": "2026-12-31T00:00:00+00:00",
-      "price": 0.43
-    },
-    {
-      "valid_from": "2026-12-31T00:00:00+00:00",
-      "valid_to": "2026-12-31T01:15:00+00:00",
-      "price": 0.41
-    },
-    {
-      "valid_from": "2026-12-31T01:15:00+00:00",
-      "valid_to": "2026-12-31T06:30:00+00:00",
-      "price": 0.39
-    },
-    {
-      "valid_from": "2026-12-31T06:30:00+00:00",
-      "valid_to": "2026-12-31T10:15:00+00:00",
-      "price": 0.41
-    },
-    {
-      "valid_from": "2026-12-31T10:15:00+00:00",
-      "valid_to": "2026-12-31T12:45:00+00:00",
-      "price": 0.39
-    },
-    {
-      "valid_from": "2026-12-31T12:45:00+00:00",
-      "valid_to": "2026-12-31T14:15:00+00:00",
-      "price": 0.37
-    },
-    {
-      "valid_from": "2026-12-31T14:15:00+00:00",
-      "valid_to": "2026-12-31T15:15:00+00:00",
-      "price": 0.39
-    },
-    {
-      "valid_from": "2026-12-31T15:15:00+00:00",
-      "valid_to": "2026-12-31T18:45:00+00:00",
-      "price": 0.41
-    },
-    {
-      "valid_from": "2026-12-31T18:45:00+00:00",
-      "valid_to": "2026-12-31T20:15:00+00:00",
-      "price": 0.39
-    },
-    {
-      "valid_from": "2026-12-31T20:15:00+00:00",
-      "valid_to": "2026-12-31T22:15:00+00:00",
-      "price": 0.37
-    },
-    {
-      "valid_from": "2026-12-31T22:15:00+00:00",
-      "valid_to": "2026-12-31T23:00:00+00:00",
-      "price": 0.35
-    },
     {
       "valid_from": "2026-12-31T23:00:00+00:00",
       "valid_to": "2026-12-31T23:15:00+00:00",
@@ -115,61 +60,6 @@
       "ok": true,
       "url": "https://e-preis.avex-tankstellen.de",
       "data": [
-        {
-          "valid_from": "2026-12-30T23:00:00+00:00",
-          "valid_to": "2026-12-31T00:00:00+00:00",
-          "price": 0.43
-        },
-        {
-          "valid_from": "2026-12-31T00:00:00+00:00",
-          "valid_to": "2026-12-31T01:15:00+00:00",
-          "price": 0.41
-        },
-        {
-          "valid_from": "2026-12-31T01:15:00+00:00",
-          "valid_to": "2026-12-31T06:30:00+00:00",
-          "price": 0.39
-        },
-        {
-          "valid_from": "2026-12-31T06:30:00+00:00",
-          "valid_to": "2026-12-31T10:15:00+00:00",
-          "price": 0.41
-        },
-        {
-          "valid_from": "2026-12-31T10:15:00+00:00",
-          "valid_to": "2026-12-31T12:45:00+00:00",
-          "price": 0.39
-        },
-        {
-          "valid_from": "2026-12-31T12:45:00+00:00",
-          "valid_to": "2026-12-31T14:15:00+00:00",
-          "price": 0.37
-        },
-        {
-          "valid_from": "2026-12-31T14:15:00+00:00",
-          "valid_to": "2026-12-31T15:15:00+00:00",
-          "price": 0.39
-        },
-        {
-          "valid_from": "2026-12-31T15:15:00+00:00",
-          "valid_to": "2026-12-31T18:45:00+00:00",
-          "price": 0.41
-        },
-        {
-          "valid_from": "2026-12-31T18:45:00+00:00",
-          "valid_to": "2026-12-31T20:15:00+00:00",
-          "price": 0.39
-        },
-        {
-          "valid_from": "2026-12-31T20:15:00+00:00",
-          "valid_to": "2026-12-31T22:15:00+00:00",
-          "price": 0.37
-        },
-        {
-          "valid_from": "2026-12-31T22:15:00+00:00",
-          "valid_to": "2026-12-31T23:00:00+00:00",
-          "price": 0.35
-        },
         {
           "valid_from": "2026-12-31T23:00:00+00:00",
           "valid_to": "2026-12-31T23:15:00+00:00",
@@ -226,49 +116,49 @@
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 2640
+            "status_age_seconds": 840
           },
           "DE*AVX*E262415": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 14400
+            "status_age_seconds": 840
           },
           "DE*AVX*E262426": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 2040
+            "status_age_seconds": 840
           },
           "DE*AVX*E262427": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 21600
+            "status_age_seconds": 840
           },
           "DE*AVX*E262430": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 21600
+            "status_age_seconds": 840
           },
           "DE*AVX*E262431": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 7200
+            "status_age_seconds": 840
           },
           "DE*AVX*E262451": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 21600
+            "status_age_seconds": 840
           },
           "DE*AVX*E262452": {
             "power_kw": 400,
             "price": 0.35,
             "status": "free",
-            "status_age_seconds": 18000
+            "status_age_seconds": 840
           }
         }
       }
