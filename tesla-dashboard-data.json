@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2027-01-01T22:42:45+01:00",
+  "checked_at": "2027-01-02T03:13:28+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2027-01-01T22:42:45+01:00",
+    "checked_at": "2027-01-02T03:13:28+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 2.089,
-    "diesel": 2.254,
-    "e5_updated_at": "2027-01-01T22:15+01:00",
-    "diesel_updated_at": "2027-01-01T22:15+01:00",
+    "e5": 2.113,
+    "diesel": 2.281,
+    "e5_updated_at": "2027-01-02T02:40+01:00",
+    "diesel_updated_at": "2027-01-02T02:40+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2027-01-01T22:42:45+01:00",
+    "checked_at": "2027-01-02T03:13:28+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37006,6 +37006,16 @@
   ],
   "news": [
     {
+      "title": "Texas Cybercab Crash Report: Police Cite Unsafe Lane Change",
+      "url": "https://www.notateslaapp.com/news/5287/texas-cybercab-crash-report-police-cite-unsafe-lane-change",
+      "published_at": "2027-01-02T00:52:00+01:00"
+    },
+    {
+      "title": "What’s New in FSD V15.2.1: Faster Parking, Speed Improvements & More",
+      "url": "https://www.notateslaapp.com/news/5286/whats-new-in-fsd-v1521-faster-parking-speed-improvements-more",
+      "published_at": "2027-01-02T00:15:00+01:00"
+    },
+    {
       "title": "Tesla Patents Hybrid Wireless Charging System",
       "url": "https://www.notateslaapp.com/news/5285/tesla-patents-hybrid-wireless-charging-system",
       "published_at": "2027-01-01T22:31:00+01:00"
@@ -37034,16 +37044,6 @@
       "title": "Tesla FSD v15.2.1 Release Notes (Update 2026.44.25.16)",
       "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.16/release-notes",
       "published_at": "2026-12-31T00:59:07+01:00"
-    },
-    {
-      "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
-      "url": "https://www.notateslaapp.com/news/5279/tesla-fsd-hits-speed-bump-in-austria-despite-eu-approval",
-      "published_at": "2026-12-30T23:33:00+01:00"
-    },
-    {
-      "title": "Tesla's Giga Shanghai Builds 1M Cars in a Year for the First Time",
-      "url": "https://www.notateslaapp.com/news/5278/teslas-giga-shanghai-builds-1m-cars-in-a-year-for-the-first-time",
-      "published_at": "2026-12-30T23:14:00+01:00"
     }
   ],
   "regional_news": [
@@ -37121,13 +37121,13 @@
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0x9b in position 1: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x8f in position 2: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2027-01-01T22:42:45+01:00",
+  "superchargers_updated_at": "2027-01-02T03:13:28+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2027-01-01T22:42:45+01:00",
-  "regional_news_updated_at": "2027-01-01T22:42:45+01:00",
-  "fuel_prices_updated_at": "2027-01-01T22:42:45+01:00",
-  "tesla_stock_updated_at": "2027-01-01T22:42:45+01:00"
+  "news_updated_at": "2027-01-02T03:13:28+01:00",
+  "regional_news_updated_at": "2027-01-02T03:13:28+01:00",
+  "fuel_prices_updated_at": "2027-01-02T03:13:28+01:00",
+  "tesla_stock_updated_at": "2027-01-02T03:13:28+01:00"
 }
