@@ -1,6 +1,6 @@
 {
   "data_version": 15,
-  "checked_at": "2027-01-02T10:09:37+01:00",
+  "checked_at": "2027-01-02T17:12:03+01:00",
   "origin": {
     "name": "AVEX Euskirchen",
     "latitude": 50.686726020023045,
@@ -35,15 +35,15 @@
     "page_url": "https://benzinpreise.de/statistik/bundeslaender",
     "e5_url": "https://benzinpreise.de/statistik/bundeslaender/super-e5",
     "diesel_url": "https://benzinpreise.de/statistik/bundeslaender/diesel",
-    "checked_at": "2027-01-02T10:09:37+01:00",
+    "checked_at": "2027-01-02T17:12:03+01:00",
     "note": "Stündlich berechnete Bundesland-Durchschnittspreise aus MTS-K-Daten",
     "license": "CC BY 4.0"
   },
   "fuel_prices": {
-    "e5": 2.087,
-    "diesel": 2.263,
-    "e5_updated_at": "2027-01-02T09:35+01:00",
-    "diesel_updated_at": "2027-01-02T09:35+01:00",
+    "e5": 2.104,
+    "diesel": 2.284,
+    "e5_updated_at": "2027-01-02T16:40+01:00",
+    "diesel_updated_at": "2027-01-02T16:40+01:00",
     "currency": "EUR",
     "unit": "l"
   },
@@ -51,7 +51,7 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/TSLA/",
     "api_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?interval=5m&range=1d&includePrePost=false",
-    "checked_at": "2027-01-02T10:09:37+01:00",
+    "checked_at": "2027-01-02T17:12:03+01:00",
     "note": "TSLA regular market price from Yahoo Finance chart metadata"
   },
   "tesla_stock": {
@@ -37048,6 +37048,12 @@
   ],
   "regional_news": [
     {
+      "title": "Aktuell: Tesla in Q4 und ganz ’26 mit Rekorden bei Elektroauto-Verkauf und Energie-Speichern",
+      "url": "https://teslamag.de/news/tesla-uebertrifft-erwartungen-q4-mehr-als-500-000-auslieferungen-68161",
+      "published_at": "2027-01-02T15:30:37+01:00",
+      "source": "TeslaMag.de"
+    },
+    {
       "title": "Vorschau: Tesla-Verkäufe in Q4 und ganz 2026 dürften gestiegen sein, Allzeit-Rekorde möglich",
       "url": "https://teslamag.de/news/tesla-verkaeufe-q4-ganz-2026-wohl-gestiegen-allzeit-rekorde-moeglich-68148",
       "published_at": "2026-12-31T06:49:38+01:00",
@@ -37112,22 +37118,16 @@
       "url": "https://teslamag.de/news/tesla-einschraenkung-robotaxi-dienst-austin-cybercab-aufprall-barriere-68035",
       "published_at": "2026-12-18T07:22:53+01:00",
       "source": "TeslaMag.de"
-    },
-    {
-      "title": "Aktuell: Tesla Cybertruck übersteht in Bolivien Schusswaffen-Angriff – dank Extra-Panzerung?",
-      "url": "https://teslamag.de/news/tesla-cybertruck-bolivien-beschuss-zwei-waffen-extra-panzerung-68017",
-      "published_at": "2026-12-17T06:50:35+01:00",
-      "source": "TeslaMag.de"
     }
   ],
   "errors": {
-    "suc_tracker": "'utf-8' codec can't decode byte 0xb4 in position 2: invalid start byte",
+    "suc_tracker": "'utf-8' codec can't decode byte 0x9e in position 5: invalid start byte",
     "nrw_supercharger_prices": "No current NRW Supercharger prices available"
   },
-  "superchargers_updated_at": "2027-01-02T10:09:37+01:00",
+  "superchargers_updated_at": "2027-01-02T17:12:03+01:00",
   "nrw_supercharger_prices_updated_at": "2026-12-07T09:54:30+01:00",
-  "news_updated_at": "2027-01-02T10:09:37+01:00",
-  "regional_news_updated_at": "2027-01-02T10:09:37+01:00",
-  "fuel_prices_updated_at": "2027-01-02T10:09:37+01:00",
-  "tesla_stock_updated_at": "2027-01-02T10:09:37+01:00"
+  "news_updated_at": "2027-01-02T17:12:03+01:00",
+  "regional_news_updated_at": "2027-01-02T17:12:03+01:00",
+  "fuel_prices_updated_at": "2027-01-02T17:12:03+01:00",
+  "tesla_stock_updated_at": "2027-01-02T17:12:03+01:00"
 }
